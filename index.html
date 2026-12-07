@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nabídkový formulář – Carlsbad Convention Bureau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="offer-css">
+/*OFFER_CSS_START*/
+.ofr{--navy:#2E3A4F;--blue:#5087C7;--light:#EEF3F9;--text:#363636;--muted:#595959;font-family:Montserrat,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6;font-size:15px}
+.ofr *{box-sizing:border-box}
+.ofr a{color:var(--blue)}
+.ofr img{max-width:100%;display:block}
+.ofr .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.ofr .hero{position:relative;min-height:560px;background:var(--navy) center/cover no-repeat;color:#fff;display:flex;flex-direction:column}
+.ofr .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,58,79,.55) 0%,rgba(46,58,79,.25) 40%,rgba(46,58,79,.85) 100%)}
+.ofr .hero>*{position:relative}
+.ofr .hero>.wrap{width:100%}
+.ofr .topbar{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.ofr .topbar img{height:62px}
+.ofr .topbar .meta{font-size:12px;text-align:right;opacity:.9;letter-spacing:.04em}
+.ofr .topbar .meta b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.ofr .hero-body{margin-top:auto;padding-bottom:110px}
+.ofr .eyebrow{display:inline-block;background:var(--blue);color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 16px;border-radius:30px;margin-bottom:18px}
+.ofr h1{font-size:46px;line-height:1.15;font-weight:700;margin:0 0 12px;max-width:820px}
+.ofr .hero-sub{font-size:18px;opacity:.95;margin:0;max-width:720px}
+.ofr .facts{position:relative;margin-top:-64px;z-index:2}
+.ofr .facts-card{background:#fff;border-radius:12px;box-shadow:0 14px 40px rgba(46,58,79,.16);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.ofr .fact{padding:22px 24px;border-right:1px solid var(--light)}
+.ofr .fact:last-child{border-right:0}
+.ofr .fact small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.ofr .fact span{font-size:16px;font-weight:600;color:var(--navy)}
+.ofr section{padding:64px 0 8px}
+.ofr .sec-head{margin-bottom:28px}
+.ofr .sec-head small{display:block;color:var(--blue);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px;margin-bottom:6px}
+.ofr h2{font-size:30px;line-height:1.2;color:var(--navy);margin:0;font-weight:700}
+.ofr .intro{font-size:17px;color:var(--text);max-width:860px;white-space:pre-line}
+.ofr .reqs{background:var(--light);border-radius:12px;padding:28px 32px;display:grid;grid-template-columns:1fr 1fr;gap:10px 36px}
+.ofr .reqs.single{grid-template-columns:1fr}
+.ofr .req{display:flex;gap:12px;align-items:flex-start;color:var(--navy)}
+.ofr .req:before{content:"";flex:0 0 20px;height:20px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' stroke='%23fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px;margin-top:2px}
+.ofr .day{margin-bottom:22px}
+.ofr .day h3{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--blue);margin:0 0 10px}
+.ofr .tl{border-left:3px solid var(--light);margin-left:6px}
+.ofr .tl-row{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:10px 0 10px 22px;position:relative}
+.ofr .tl-row:before{content:"";position:absolute;left:-8px;top:17px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.ofr .tl-row b{color:var(--navy)}
+.ofr .venue{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;background:#fff;border-radius:14px;box-shadow:0 8px 30px rgba(46,58,79,.10);padding:22px;margin-bottom:32px;break-inside:avoid;page-break-inside:avoid}
+.ofr .venue:nth-child(even){grid-template-columns:1fr 1.1fr}
+.ofr .venue:nth-child(even) .gal{order:2}
+.ofr .gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:8px;min-height:340px}
+.ofr .gal img{width:100%;height:100%;object-fit:cover;border-radius:10px;background:var(--light)}
+.ofr .gal img:first-child{grid-row:1/3}
+.ofr .gal.n1{grid-template-columns:1fr;grid-template-rows:1fr}
+.ofr .gal.n1 img{grid-row:auto}
+.ofr .gal.n2{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+.ofr .gal.n2 img{grid-row:auto}
+.ofr .gal.n0{display:flex;align-items:center;justify-content:center;background:var(--light);border-radius:10px;color:var(--muted);font-size:13px}
+.ofr .v-body{padding:6px 6px 6px 0;display:flex;flex-direction:column}
+.ofr .v-num{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.12em;text-transform:uppercase}
+.ofr .venue h3{font-size:23px;line-height:1.25;color:var(--navy);margin:6px 0 10px}
+.ofr .v-meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:12px}
+.ofr .v-meta b{color:var(--navy)}
+.ofr .v-desc{margin:0 0 14px}
+.ofr .why{background:var(--light);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:12px 16px;margin-bottom:14px;color:var(--navy);font-size:14px;white-space:pre-line}
+.ofr .why b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:2px}
+.ofr .chips-t{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin:4px 0 8px}
+.ofr .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.ofr .chip{background:#fff;border:1.5px solid var(--blue);color:var(--navy);border-radius:30px;padding:5px 13px;font-size:13px;font-weight:500;text-decoration:none}
+.ofr a.chip:hover{background:var(--blue);color:#fff}
+.ofr .price{font-size:14px;color:var(--navy);margin-bottom:14px}
+.ofr .price b{color:var(--blue)}
+.ofr .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.ofr .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.04em;padding:10px 20px;border-radius:30px}
+.ofr .btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.ofr .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ofr .act{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 6px 22px rgba(46,58,79,.09);display:flex;flex-direction:column;break-inside:avoid;page-break-inside:avoid}
+.ofr .act img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--light)}
+.ofr .act div{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.ofr .act small{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.ofr .act h4{margin:4px 0 6px;color:var(--navy);font-size:16px;line-height:1.3}
+.ofr .act p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.ofr .act a{margin-top:auto;font-weight:600;font-size:13px;text-decoration:none}
+.ofr .about{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.ofr .about img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ofr .about ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ofr .about li{background:var(--light);border-radius:8px;padding:9px 12px;font-size:13px;font-weight:600;color:var(--navy)}
+.ofr table.budget{width:100%;border-collapse:collapse;font-size:15px}
+.ofr table.budget td{padding:12px 4px;border-bottom:1px solid var(--light)}
+.ofr table.budget td:last-child{text-align:right;font-weight:600;color:var(--navy);white-space:nowrap}
+.ofr .note{font-size:13px;color:var(--muted);margin-top:12px;white-space:pre-line}
+.ofr .contact{background:var(--navy);color:#fff;border-radius:14px;padding:36px 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;margin:64px 0 0}
+.ofr .contact h2{color:#fff}
+.ofr .contact p{opacity:.9;margin:10px 0 0}
+.ofr .contact .person{background:rgba(255,255,255,.07);border-radius:10px;padding:20px 22px}
+.ofr .contact .person b{font-size:18px;display:block}
+.ofr .contact .person span{display:block;font-size:13px;opacity:.75;margin-bottom:10px}
+.ofr .contact a{color:#fff}
+.ofr footer{background:var(--navy);color:#fff;margin-top:64px;padding:40px 0 26px}
+.ofr .logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px 30px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.15)}
+.ofr .logos a{display:block}
+.ofr .logos a.main{margin-right:auto;padding-right:30px}
+.ofr .logos img{height:30px;width:auto;filter:brightness(0) invert(1);opacity:.85}
+.ofr .logos img.sm{height:20px}
+.ofr .logos img.ccb{height:84px;filter:none;opacity:1}
+.ofr .logos img.raw{filter:none}
+.ofr .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;font-size:12px;opacity:.75}
+.ofr .foot a{color:#fff}
+@media (max-width:820px){
+ .ofr h1{font-size:32px}.ofr .facts-card{grid-template-columns:1fr 1fr}.ofr .fact{border-bottom:1px solid var(--light)}
+ .ofr .venue,.ofr .venue:nth-child(even){grid-template-columns:1fr}.ofr .venue:nth-child(even) .gal{order:0}
+ .ofr .acts{grid-template-columns:1fr 1fr}.ofr .about,.ofr .contact,.ofr .reqs{grid-template-columns:1fr}
+ .ofr .tl-row{grid-template-columns:80px 1fr}
+}
+@media (max-width:520px){.ofr .acts{grid-template-columns:1fr}.ofr .gal{min-height:240px}}
+@media print{
+ .ofr{font-size:12.5px}.ofr .hero{min-height:420px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .ofr *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .ofr section{padding-top:36px}.ofr .venue{box-shadow:none;border:1px solid #dde5ef}
+ .ofr .act{box-shadow:none;border:1px solid #dde5ef}.ofr .acts{grid-template-columns:repeat(3,1fr)}
+ .ofr .gal{min-height:260px}
+}
+/*OFFER_CSS_END*/
+</style>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Montserrat,Arial,sans-serif;background:#d9e1ec;color:#2E3A4F}
+.bar{position:fixed;top:0;left:0;right:0;height:56px;background:#2E3A4F;color:#fff;display:flex;align-items:center;gap:8px;padding:0 14px;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.bar .title{font-weight:700;font-size:14px;margin-right:10px;white-space:nowrap}
+.bar .title span{color:#8db5e3;font-weight:600}
+.bar button,.bar select,.bar label.btn{font:600 11.5px Montserrat,Arial;border:0;border-radius:20px;padding:7px 11px;cursor:pointer;background:rgba(255,255,255,.12);color:#fff;white-space:nowrap}
+.bar button:hover,.bar label.btn:hover{background:rgba(255,255,255,.22)}
+.bar button.primary{background:#5087C7}
+.bar button.primary:hover{background:#3f74b3}
+.bar select option{color:#2E3A4F}
+.bar .sp{flex:1}
+.bar .saved{font-size:11px;opacity:.7;white-space:nowrap}
+@media (max-width:1450px){.bar .saved,.bar .title span{display:none}}
+.bar{overflow-x:auto}
+.app{position:fixed;top:56px;left:0;right:0;bottom:0;display:grid;grid-template-columns:440px 1fr}
+.ed{overflow-y:auto;background:#f4f7fb;border-right:1px solid #cdd8e6;padding:14px 14px 80px}
+.pv{overflow-y:auto;padding:24px}
+.pv .page{max-width:1180px;margin:0 auto;box-shadow:0 10px 40px rgba(46,58,79,.25);border-radius:6px;overflow:hidden}
+body.full .app{grid-template-columns:0 1fr}body.full .ed{display:none}
+details.box{background:#fff;border:1px solid #dbe3ee;border-radius:10px;margin-bottom:10px}
+details.box>summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:700;font-size:13px;display:flex;align-items:center;gap:8px}
+details.box>summary::-webkit-details-marker{display:none}
+details.box>summary:before{content:"▸";color:#5087C7;transition:transform .15s}
+details.box[open]>summary:before{transform:rotate(90deg)}
+details.box>summary em{font-style:normal;font-weight:500;color:#7d8ba0;font-size:11px;margin-left:auto}
+.bx{padding:0 14px 14px}
+.f{display:block;margin-bottom:9px}
+.f>span{display:block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#5c6b82;margin-bottom:3px}
+.f input,.f textarea,.f select,.inp{width:100%;font:500 13px Montserrat,Arial;color:#2E3A4F;border:1px solid #cbd6e4;border-radius:7px;padding:8px 10px;background:#fff}
+.f textarea{resize:vertical;min-height:70px;line-height:1.45}
+.f input:focus,.f textarea:focus,.f select:focus,.inp:focus{outline:2px solid #5087C7;border-color:#5087C7}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.hint{font-size:11.5px;color:#6d7b90;margin:2px 0 10px;line-height:1.45}
+.b{font:600 12px Montserrat,Arial;border:1px solid #5087C7;color:#5087C7;background:#fff;border-radius:18px;padding:6px 12px;cursor:pointer}
+.b:hover{background:#5087C7;color:#fff}
+.b.fill{background:#5087C7;color:#fff}
+.b.fill:hover{background:#3f74b3}
+.b.sm{padding:3px 9px;font-size:11px}
+.b.red{border-color:#c0504d;color:#c0504d}.b.red:hover{background:#c0504d;color:#fff}
+.tip{border:1px solid #dbe3ee;border-radius:9px;padding:10px;margin-bottom:10px;background:#fbfcfe}
+.tip-h{display:flex;gap:6px;align-items:center;margin-bottom:8px}
+.tip-h strong{flex:1;font-size:13px}
+.thumbs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.thumbs div{position:relative;width:72px;height:54px;border-radius:6px;overflow:hidden;background:#e7edf5}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:2px;right:2px;border:0;border-radius:50%;width:18px;height:18px;line-height:16px;font-size:12px;background:rgba(46,58,79,.85);color:#fff;cursor:pointer;padding:0}
+.thumbs button.l{right:auto;left:2px}
+.cat{max-height:330px;overflow-y:auto;border:1px solid #dbe3ee;border-radius:8px;background:#fff}
+.ci{display:flex;gap:9px;align-items:center;padding:7px 8px;border-bottom:1px solid #eef2f7;font-size:12.5px}
+.ci img{width:56px;height:40px;object-fit:cover;border-radius:5px;background:#e7edf5;flex:0 0 56px}
+.ci .t{flex:1;line-height:1.3}
+.ci .t small{display:block;color:#7d8ba0}
+.ci.on{background:#eaf2fb}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.chk label{display:flex;gap:7px;align-items:center;font-size:12px;border:1px solid #dbe3ee;border-radius:7px;padding:5px;background:#fff;cursor:pointer;line-height:1.25}
+.chk label img{width:38px;height:30px;border-radius:4px;object-fit:cover;flex:0 0 38px}
+.chk label.on{border-color:#5087C7;background:#eaf2fb}
+.grp{font-size:11px;font-weight:700;color:#5087C7;text-transform:uppercase;letter-spacing:.06em;margin:10px 0 6px}
+.mini-chips{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 6px}
+.mini-chips span{background:#eaf2fb;border:1px solid #b9d0ec;border-radius:14px;padding:2px 4px 2px 9px;font-size:11.5px;display:inline-flex;align-items:center;gap:4px}
+.mini-chips button{border:0;background:none;cursor:pointer;color:#5087C7;font-size:13px;padding:0 3px}
+.prow{display:grid;grid-template-columns:80px 70px 1fr 26px;gap:5px;margin-bottom:5px}
+.brow{display:grid;grid-template-columns:1fr 120px 26px;gap:5px;margin-bottom:5px}
+.x{border:0;background:#eef2f7;border-radius:6px;cursor:pointer;color:#c0504d;font-size:15px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#2E3A4F;color:#fff;padding:10px 18px;border-radius:22px;font-size:13px;z-index:99;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media print{.bar,.ed,.toast{display:none!important}.app{position:static;display:block}.pv{padding:0;overflow:visible}.pv .page{box-shadow:none;border-radius:0;max-width:none}body{background:#fff}html,body{height:auto}}
+@media (max-width:980px){.app{grid-template-columns:1fr}.pv{display:none}body.full .pv{display:block}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="title">CCB <span>Nabídkový formulář</span></div>
+  <button data-act="new">＋ Nová nabídka</button>
+  <select id="openSel" title="Otevřít uloženou nabídku"></select>
+  <button data-act="dup" title="Vytvořit kopii aktuální nabídky">Kopie</button>
+  <button data-act="del" title="Smazat aktuální nabídku z prohlížeče">Smazat</button>
+  <div class="sp"></div>
+  <span class="saved" id="savedInfo"></span>
+  <select id="langSel" title="Jazyk popisků nabídky"><option value="cs">CZ</option><option value="en">EN</option><option value="de">DE</option></select>
+  <button data-act="full">Náhled</button>
+  <button data-act="json">Uložit soubor</button>
+  <label class="btn">Načíst soubor<input type="file" id="jsonIn" accept=".json" hidden></label>
+  <button data-act="print">Tisk / PDF</button>
+  <button class="primary" data-act="export">Stáhnout jako web</button>
+</div>
+<div class="app">
+  <div class="ed" id="ed"></div>
+  <div class="pv"><div class="page" id="pv"></div></div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const IMG='https://www.carlsbad-convention.cz/storage/images/';
+const VENUES_RAW=`hotel-tri-lilie-frantiskovy-lazne|Hotel Tři Lilie – Františkovy Lázně|Národní třída 3/10, 351 01 Františkovy Lázně|60|Hotel nabízí 20 dvoulůžkových pokojů, osm jednolůžkových pokojů a dvě apartmá. Doprovodný program může zahrnovat lázeňské a wellness procedury, návštěvu Aquafora, degustaci nebo další zážitkové a teambuildingové aktivity.|https://www.trililie.cz/frantiskovy-lazne/|6b0043730313a.jpg 6b00437313d22.jpg 6b0043b9e7d2f.jpg
+spa-resort-pawlik-aquaforum-frantiskovy-lazne|Spa Resort Pawlik-Aquaforum – Františkovy Lázně|5. května 106/9, 351 01 Františkovy Lázně|50|Resort nabízí 265 pokojů a apartmánů, restauraci s rautovým provozem, Café Pawlik a rozsáhlý venkovní areál. Součástí komplexu je Aquaforum o rozloze přes 4 000 m², moderní lázeňská klinika, wellness procedury a sportovní zázemí.|https://pawlik-aquaforum.cz/|6b0041dca703a.jpg 6b0041dcdca35.jpg 6b0041dce8a6d.jpg
+cisarske-lazne-frantiskovy-lazne|Císařské lázně – Františkovy Lázně|5. května 154, 351 01 Františkovy Lázně|40|Císařské lázně jsou novorenesanční lázeňskou budovou postavenou v letech 1878–1880 podle návrhu architekta Gustava Wiedermanna. Historický objekt je součástí Spa Resortu Pawlik-Aquaforum a s hotelem je přímo propojen vyhřívanou chodbou.|https://pawlik-aquaforum.cz/|6b0040a74c0c4.jpg 6b0040a806bb1.jpg 6b0040a8bc6ea.jpg
+spolecensky-dum-frantiskovy-lazne|Společenský dům – Františkovy Lázně|Národní 161/1, 351 01 Františkovy Lázně|260|Reprezentační sál z 19. století s historickou výzdobou, monumentálními lustry, pódiem a variabilním uspořádáním. Je vhodný pro konference, plesy, koncerty, galavečery, bankety a rauty. Při divadelním uspořádání pojme až 260 hostů.|https://spolecensky-dum.cz/|6b003df9c96c8.jpg 6b003dfb2f04e.jpg 6b003dfbac326.jpg
+horni-hrad-hauenstejn-krasny-les|Horní hrad Hauenštejn – Krásný Les|Horní Hrad 1, Krásný Les, 363 01 Ostrov|110|Hrad zajišťuje stravování formou snídaní, polopenze, plné penze, hostin nebo rautů. Doprovodný program může zahrnovat rytířská vystoupení, sokolnictví, ohnivou show, historické zbraně nebo prohlídku hradu, arboreta a botanické zahrady.|https://hornihrad.cz/|6b0039c3746e1.jpg 6b0039c3b3696.jpg 6b0039c3c14fe.jpg
+zamek-kamenny-dvur|Zámek Kamenný Dvůr|Kamenný Dvůr 1, 357 51 Kynšperk nad Ohří|30|Pro pracovní program lze využít konferenční místnost s kapacitou přibližně 30 osob. Společenskou část akce je možné uspořádat také v Rytířském sále, zámecké restauraci, vinném sklípku, lobby baru nebo na letní terase s výhledem do parku.|https://www.zamekkamennydvur.cz/|6ae9cd61f0838.jpg 6ae9cd623d06c.jpg 6ae9cd63627e9.jpg
+lovecky-penzion-fric-bezdekov|Lovecký penzion Frič – Bezděkov|Bezděkov 33, 364 01 Toužim|50|Ubytování v jednolůžkových až třílůžkových pokojích s vlastním sociálním zařízením. Doprovodný program může zahrnovat pěší nebo cyklistické výlety, rybaření, krmení zvěře v obůrce, masáže nebo profesionální fotografování.|https://www.penzionfric.cz/|6ae9cb825c35f.jpg 6ae9cb826fe62.jpg 6ae9cb827b991.jpg
+statek-kopanina|Statek Kopanina|Kopanina 30, 351 34 Nový Kostel|80|Pro pořádání akcí je k dispozici stodola o rozloze 220 m², zastřešená pergola o rozloze 170 m² a taverna se společenskou místností, kuchyní a výčepním zařízením. Statek poskytuje stoly a židle pro 80 osob.|https://www.statek-kopanina.cz/|6ae9c1c9ef22c.jpg 6ae9c1ca2cc07.jpg 6ae9c1ca3c4b1.jpg
+pension-h-jachymov|Pension H – Jáchymov|Vršek 36, 362 51 Jáchymov|50|Ubytování v jednolůžkových až šestilůžkových pokojích a apartmánech. Součástí penzionu je krytý vyhřívaný bazén, vířivka, infrasauna, posilovna a multifunkční hřiště.|https://www.pensionh.cz/|6ae9abab6dca5.jpg 6ae9abab7cf26.jpg 6ae9abab84c7d.jpg
+hotel-u-spejcharu|Hotel U Špejcharu – Kopanina|Kopanina 13, 351 34 Nový Kostel|200|Ubytování v pokojích, apartmánech a v sezoně také ve srubu na koňském ranči. Doprovodný program může zahrnovat wellness, projížďky na koních, aktivity na farmě, grilování nebo pobyt v okolní přírodě.|https://www.hoteluspejcharu.cz/|6ae9aa5104d19.JPG 6ae9aa512a408.jpg 6ae9aa51384e8.JPG
+letohradek-ostrov|Letohrádek Ostrov|Zámecký park 226, 363 01 Ostrov|40|Pobočka Galerie umění Karlovy Vary s výstavami českého umění první poloviny 20. století. Prostory pro 30–40 osob jsou vhodné pro komorní setkání, prezentace, workshopy a tvůrčí programy.|https://www.galeriekvary.cz/o-letohradku-ostrov/|6aa805485bd52.jpg 6aa8054871672.jpg
+klasterni-areal-v-ostrove|Klášterní areál – Ostrov|Klášterní 141/D, 363 01 Ostrov|100|Doprovodný program může zahrnovat 360° videomapping Carpe diem – Memento mori v kapli sv. Anny, audiovizuální instalaci propojující světlo, zvuk a barokní architekturu.|https://kkc-ostrov.cz/2022/07/14/klasterni-areal-ostrov/|6aa804ef9447d.jpg 6aa804efb7483.webp
+dum-kultury-ostrov|Dům kultury Ostrov|Mírové náměstí 733, 363 01 Ostrov|391|Klasické kukátkové divadlo s jevištěm, přízemím, balkonem a lóžemi. Sál disponuje filmovým plátnem, ozvučením, světelnou technikou a možností úplného zatemnění.|https://kkc-ostrov.cz/2022/06/20/dum-kultury-ostrov/|6aa8028c02907.jpg 6aa8028c52065.jpg 6aa8028c96316.jpg
+stara-radnice-ostrov|Stará radnice Ostrov|Staré náměstí 46, 363 01 Ostrov|30|V přízemí se nachází původní Síň konšelů s dochovaným fragmentem renesanční nástěnné malby. Historické prostory lze využít pro výstavy, přednášky, komorní koncerty a workshopy.|https://kkc-ostrov.cz/2022/06/08/stara-radnice-ostrov/|6aa801a4c8dac.jpg 6aa801a521f0a.jpg
+ostrovsky-zamek-zastupitelsky-sal|Ostrovský zámek – Zastupitelský sál|Jáchymovská 1, 363 01 Ostrov|100|Podle požadavků pořadatele lze využít zvukovou techniku a projekční zařízení. Občerstvení je možné po domluvě zajistit prostřednictvím bufetu v Dvoraně zámku.|https://ostrov.cz/default/default/8983_zastupitelsky-sal-pronajem|6aa8003150fcf.jpeg 6aa80031c669b.jpg
+hotel-vitkova-hora-karlovy-vary|Hotel Vítkova Hora – Karlovy Vary|Olšová Vrata 59, 360 01 Karlovy Vary|200|Konferenční prostory a Air Club s barem a tanečním parketem pro školení, firemní setkání a večírky. Maximální kapacita akcí je 120 osob, při rautovém uspořádání až 200 osob.|https://www.vitkovahora.cz/cs/|6a8b507552e72.jpg 6a8b50758f8ec.jpg 6a8b5075c3f2d.jpg
+dvur-stran|Dvůr Stráň|Stráň 6, 360 01 Sadov|90|Rodinný hotel a penzion s rekreačním areálem na úpatí Krušných hor nedaleko Karlových Varů. Vnitřní i venkovní prostory pro školení, porady, firemní večírky a teambuildingy až pro 90 osob.|https://www.dvurstran.cz/cs/|6a8b4ec70365e.jpg 6a8b4ec742b28.jpg 6a8b4ec785db5.jpg
+josefuv-dvur-jimlikov|Josefův Dvůr – Jimlíkov|Jimlíkov 56, 362 25 Nová Role|80|Venkovský areál obklopený přírodou asi 12 km od Karlových Varů nabízí vnitřní i venkovní prostory pro společenské a firemní akce až pro 80 hostů.|https://josefuvdvur.cz/|6a8b4d74c7821.jpg 6a8b4d751d116.jpg 6a8b4d753517f.jpg
+hospoda-dubina|Hospoda Dubina|Dubina 30, 362 72 Kyselka|300|Hlavní sál pojme až 120 hostů. Doplnit jej lze nočním barem s krbem, salónkem s výhledem na řeku, vinárnou, restaurací a terasou – celková kapacita až 300 hostů.|http://www.hospodadubina.cz/|6a8b4ae556d30.jpg 6a8b4ae56ea96.jpg 6a8b4ae5809ac.jpg
+carlsbad-inn-hotel-apartments|Carlsbad INN hotel & apartments – Dalovice|Široká 240/2, 362 63 Dalovice|160|Moderní ubytování a konferenční zázemí v klidné obci Dalovice, jen několik minut od centra Karlových Varů. Konferenční místnost až pro 30 osob s projektorem a flipchartem.|https://www.carlsbadinn.cz/cs/|6a37d079c85cb.JPG 6a37d07b23b9f.JPG 6a37d07c5d0df.JPG
+postovni-dvur-karlovy-vary|Poštovní dvůr – Karlovy Vary|Slovenská 309/2, 360 07 Karlovy Vary|400|Klasicistní památka z roku 1791, kdysi centrum společenského života lázeňské smetánky – v sálech hrál Paganini a na kávu sem chodil Goethe. Po rozsáhlé rekonstrukci se znovu otevírá jako venue s příběhem.|https://postovnidvur.cz/|6a27ecbc0bb3e.jpg 6a27ecbc88601.jpg 6a27ecbd002f1.jpg
+restaurace-a-penzion-na-gruntu-lipna|Restaurace a penzion Na Gruntu – Lipná|Lipná 45, 352 01 Hazlov|100|Restaurace s vlastní farmou Kořeny, která zásobuje kuchyni čerstvými surovinami. Kuchyně se zaměřuje na staročeskou a starochebskou gastronomii.|https://www.restauracenagruntu.cz/|6a143b62a7a80.jpg 6a143b27f2436.jpg 6a143b2783d8b.jpg
+amfiteatr-a-letni-kino-karlovy-vary|Amfiteátr a Letní Kino Karlovy Vary|Slovenská 2003, 360 01 Karlovy Vary|3500|Jedinečný venkovní amfiteátr s nezaměnitelnou atmosférou – pro koncerty, festivaly, divadlo, firemní akce i filmové projekce.|https://www.letnakvary.cz/|6a1433ca69009.JPG 6a1433cb1f9ac.jpeg 6a1433cbec92a.jpeg
+statek-jakubov|Statek Jakubov|Jakubov 40, 363 01 Vojkovice|120|Kombinace vnitřních i venkovních prostor: restaurace s barem pro cca 50 osob, klenbový sál pro 70 hostů a prostorná stodola až pro 120 osob s barem, tanečním parketem a pódiem.|https://www.statekjakubov.cz/|69c2b45f04789.jpg 69c2b45f749a0.jpg 69c2b45f1fea6.jpg
+dvur-valec|Dvůr Valeč|Široká 182, 364 55 Valeč-Chyše|100|Stylový historický areál s nádechem barokní elegance v jedné z nejromantičtějších lokalit Karlovarského kraje – autentická architektura a klidné venkovské prostředí.|https://www.dvurvalec.cz/|69c2b2d84e4e1.jpg 69c2b2d8a6a22.webp 69c2b2d931fbe.webp
+opusteny-mlyn-otrocin|Opuštěný mlýn – Otročín|Otročín 67, 364 01 Otročín|100|Citlivě zrekonstruovaný bývalý mlýn v klidném přírodním prostředí, ideální pro soukromé i firemní akce s autentickou atmosférou.|https://opustenymlyn.cz/|69c2afecb1b1f.jpg 69c2afece3015.jpg 69c2afed0437b.jpeg
+palac-sparkasse-karlovy-vary|Palác Sparkasse Karlovy Vary|Divadelní náměstí 243/1, 360 01 Karlovy Vary|550|Historický palác na Divadelním náměstí s bohatě zdobenými interiéry, salonky a výhledem na Jánský most a Vřídelní ulici.|https://www.carlsbad-convention.cz/prostory/palac-sparkasse-karlovy-vary|68acc35fc1abd.jpg 68acc3607447c.jpg 68acc3610263a.jpg
+blaho-work-ostrov|Blaho & work Ostrov|Masarykova 1299, 363 01 Ostrov|80|Coworkingové centrum s kvalitním wi-fi, polohovacími stoly a kávou z místních pražíren. Sál lze využít pro školení, workshopy a přednášky až pro 80 osob.|https://blaho.work/|683fbc550f36c.jpg 683fbc55f1d21.jpg 683fbc56d5fb0.jpg
+cihelny-golf-wellness-resort-becov-nad-teplou|Cihelny Golf & Wellness Resort|Cihelny 7, 364 64 Bečov nad Teplou|100|Luxusní čtyřhvězdičkový hotel uprostřed přírody nedaleko Karlových Varů – wellness s bazénem, restaurace, konferenční zázemí a golf. Ideální pro firemní akce, teambuildingy i golfové turnaje.|https://www.axxoshotels.com/cs/cihelny-golf-wellness-resort|67dbe48ab0525.jpg 67dbe48b6512c.jpg 67dbe48c0761e.jpg
+hotel-orion-plesivec|Hotel Orion Plešivec|Plešivecká 500, 362 35 Abertamy|75|Stylový horský srub přímo v areálu Plešivec, v centru adrenalinového parku – pro firemní a společenské akce i oslavy.|https://hotelorion.eu/cs|67ed7e9970e1f.jpg 675b3ac11e5d4.jpg 675b3ac12ef23.jpg
+lidovy-dum-karlovy-vary|Lidový dům Karlovy Vary|Školní 7, 360 17 Karlovy Vary|392|Velký sál a související prostory pro koncerty, plesy, konference, semináře, kongresy, výstavy, školení i firemní večírky přímo v Karlových Varech.|http://www.ldkv.cz/|
+hotel-esplanade-spa-golf-resort-marianske-lazne|Hotel Esplanade Spa & Golf Resort Mariánské Lázně|Karlovarská 434/15, 353 01 Mariánské Lázně|300|Luxusní konferenční prostory pro významné konference, společenské akce, obchodní setkání, prezentace, semináře a bankety.|https://www.esplanade-marienbad.cz/hotel|675b350d41063.webp 675b350de106a.webp 675b350e70e21.webp
+grandhotel-pacifik-health-spa-hotel-marianske-lazne|Grandhotel Pacifik Health Spa Hotel Mariánské Lázně|Mírové náměstí 84, 353 01 Mariánské Lázně|50|Historická dominanta Hlavní třídy nedaleko kolonády se Zpívající fontánou. Kvalitní ubytování, gastronomie a komplexní lázeňská péče přímo v hotelu.|https://ensanahotels.com/cs/hotely/pacifik|6780f0c3299b0.webp 67ed81abeaeac.jpg 6780f0c3b1828.webp
+plavirna-otovice|Plavírna Otovice|V Březinkách 185, 360 01 Otovice|250|Multifunkční areál u Karlových Varů s prostory pro firemní a společenské akce, včetně stylového pánského klubu s kulečníkem, vinotékou a humidorem.|https://www.plavirna.cz/cs/|6a14357b15e12.jpg 6780f1813a4b1.jpg 6780f181aef65.jpg
+kancelare-sokolov|Kanceláře Sokolov|Boženy Němcové 2042, 356 01 Sokolov|20|Krátkodobý pronájem zasedacích místností, odpočinkové zóny a meeting pointy v centru Sokolova.|https://kancelare-sokolov.cz/|61vfoaSC316RgTJCcjRTB4FGKSTsAbNqpREg5mw8.jpg 1HscNEkkJNyY84g7yUgdcerHLpE0x5pt4saWBIbP.jpg 6780f1cb3edc8.jpg
+nova653ka-horni-slavkov|Nová653ka Horní Slavkov|Dlouhá 634/12, 357 31 Horní Slavkov|20|Plně vybavené sdílené kancelářské pracoviště v nově rekonstruovaném objektu – odpočinková zóna, kuchyňka a rychlý internet.|https://653ka9.webnode.cz/|67dbd5bcc989a.jpg 67dbd5bce3bed.jpg
+podnikatelsky-inkubator-kanov-cheb|Podnikatelský inkubátor KANOV – Cheb|Evropská 51, 350 02 Cheb|50|Plně vybavené konferenční místnosti pro školení, přednášky, workshopy a formální i neformální setkání.|https://www.kanov.cz/pobocka-cheb/|FuRVYyCVbiqedXPXUBzmQXWBjOUvo7395wlyoGFk.jpg CGKEHwnYtOqY77LSCCIiCxnAPOen8OGn7hjXNSPF.jpg 6780f26871104.jpg
+kanov-karlovy-vary|Kanov Karlovy Vary|Závodní 278, 360 18 Karlovy Vary|50|Podnikatelský inkubátor s inovační infrastrukturou pro celý Karlovarský kraj a prostory pro školení a setkání.|https://www.kanov.cz/|qTNMmra0At8HEbUo1o8ZutoqiEqmDXawOlP9Dm46.jpg fSCgcZzEp1gJKEP6T7pookT6hXHJ4p9ScpZZhGJE.jpg
+inovacni-centrum-inion|Inovační centrum INION – Karlovy Vary|Drahomířino nábřeží 16, 360 01 Karlovy Vary|70|Moderní kanceláře a prostory pro workshopy, školení a výstavy – místo pro kreativní lidi.|https://www.inion.cz/|b7t1DFvmE42DTxc5HTLFZWefRzq9YfS932cOkjZC.jpg POXNaRZXHJbgOdCEF3TlrHiO9zgEG9LBGmsDt69Z.jpg yVcTbj5Lb7XSdDJQLE3LaIPV1HgDOH04w4FFEapr.jpg
+areal-dvorana|Areál Dvorana – Karlovy Vary|Chebská 394/44, 360 06 Karlovy Vary|280|Velký prosklený stan s variabilním uspořádáním pro oslavy a eventy, s rautovými stoly a vinotékou.|https://hoteldvorana.cz/|wFTZWduW2jlysysfXEqku1G8MP1QeIa0kzooqdfF.jpg 6759f9d05db72.jpg 6759f9d0907f1.jpg
+wellness-hotel-green-paradise|Wellness hotel Green Paradise – Karlovy Vary|Hamerská 1, 360 01 Březová|60|Wellness hotel v klidném prostředí obklopeném lesy, každý pokoj s výhledem do přírody.|https://www.hotelgreenparadise.cz/|67dbd7b513c90.jpg 67dbd7b53232b.jpeg 67dbd7b545d0a.jpg
+hotel-marttel|Hotel Marttel – Karlovy Vary|Lidická 447/12, 360 01 Karlovy Vary|80|Salonek Cinema s denním světlem a kompletní technikou – pro firemní akce, školení, semináře, teambuildingy, rauty i bankety.|https://hotelmarttel.cz/|455t6uAvEJMPZVR3HM3NjriL7bWM4TVmvoSPcjIk.jpg 6780f951eb9a6.jpg 6780f95242dd4.jpg
+bohemia-lazne-a-s-sanatorium-krivan|Bohemia-lázně a.s., sanatorium Kriváň|Sadová 5, 360 01 Karlovy Vary|95|Lázeňská společnost s kapacitou 669 lůžek a vlastním balneoprovozem s procedurami využívajícími karlovarskou minerální vodu.|https://bohemia-lazne.cz/gastronomie/kongresy/|Wlmjf6mkLTqUZd0h59z1A2YMBzKk5BdSmcOPD6U6.jpg xCoNYaeoKkPkX1ArYbPHaezqF5wimsMvTQhG8IT0.jpg 678101c762b59.jpg
+bristol-royal|Bristol Royal – Karlovy Vary|Sadová 2023/19, 360 01 Karlovy Vary|120|Léčebný, hotelový a wellness komplex v samém srdci Karlových Varů – komfortní ubytování, lázeňské a wellness pobyty.|https://bristolgroup.cz/cs/|qQPPDLfG2Hbc7m1TlBnWb5zJvD3RiiRuA3tpDTET.jpg 6787a406e8023.jpg 6787a4071815f.jpg
+spa-resort-sanssouci|Spa Resort Sanssouci – Karlovy Vary|U Imperiálu 198/11, 360 01 Karlovy Vary|440|Resort uprostřed zeleně v blízkosti centra Karlových Varů s velkým počtem sálů a salonků pro společenské i firemní akce.|https://www.spa-resort-sanssouci.cz/|6787a486d611a.jpg eKBBxsUYjrmVkmglU8pbQ4S65q4AuygUhhzXLNPH.jpg L42CRdHz7Nx00E96E7SE9X6wyMdXnCq5UvowhDeg.jpg
+spa-hotel-imperial|Spa Hotel Imperial – Karlovy Vary|Libušina 1212/18, 360 01 Karlovy Vary|400|Velká ubytovací kapacita, komplexní lázeňské služby a moderní konferenční zázemí pro malé, střední i větší akce.|https://www.spa-hotel-imperial.cz/|2TW353dHnQvkUYVs0nMYa5WSP7rqU4X46J9zNUqE.jpg Rl1WE4qoiF7xWeFLcj9wznEyjtNrzgIbljJxyJX0.jpg 675b2fd6a7f3e.jpg
+kv-arena|Mattoni Arena – Karlovy Vary|Západní 1812/73, 360 01 Karlovy Vary|7500|Multifunkční aréna propojená s tréninkovou halou – pro sportovní akce, koncerty, konference, kongresy a meetingy.|https://kvarena.cz/|ktIhgPUW0NJ1jHLifVa6coOtgT12cvBN84Qs7uVF.jpg ulsGsp8ik8gsjQSOVkte0n0hzMYCexg7SaSfY8ya.jpg oAtzITGpApVKZxS82MgSh9P3jSKayIQW6WSZY9A4.jpg
+wellness-hotel-stein|Wellness hotel Stein – Cheb|Skalka 10, 350 02 Cheb|175|Ubytování, relaxace, sport i firemní akce v malebné přírodě u přehrady Skalka u Chebu.|https://www.resortstein.cz/|6787a6505dd65.jpg 5c8zUk0FMhqjIz6GmN5qWjShqjbuxBVLxs6FwKSG.jpg 6787a6507b504.jpg
+kulturni-dum-svoboda|Kulturní dům Svoboda – Cheb|Za Mostní branou 5, 350 02 Cheb|931|Multifunkční objekt v centru historického Chebu s hlavním sálem, galerií a historickým sklepením.|https://www.kcsvoboda.cz/pronajmy|CXA1TGrcQNf7bYlEVrouUYK0Lbso4v16dowAysz5.jpg 6761e8f69100e.jpeg 6787a6f1a8aa6.jpg
+harvey-spa-hotel|Harvey Spa Hotel – Františkovy Lázně|Dlouhá 222, 351 01 Františkovy Lázně|60|Moderní hotel v neoklasicistní budově z roku 1810 v blízkosti centrálního lesoparku Františkových Lázní.|https://www.harveyspahotel.com/cs/|KwWvGBcF4XIqHxWJFtARMOBkzXJUz6ePOcFNhm20.jpg 6aa7e882b8151.jpg 6aa7e883151eb.jpg
+hotel-pyramida|Hotel Pyramida – Františkovy Lázně|Slatina 91, 351 01 Františkovy Lázně|116|Restaurace, kavárna, seminární salonek a konferenční místnost – reprezentativní prostředí pro firemní akce, 4 minuty jízdy od Chebu.|https://www.hotel-pyramida.cz/|FQuND42SsluSPae9OVzzsUDWclq2QsmjpIfpFRnM.jpg kHnRxPGg2NkFLJITBvlDlEqFUW2983K0iYu1mpSC.jpg 2cnUddJbDKiWErdWnpLL06EgWyDemCbtfuuLTCp4.jpg
+statek-salajna|Statek Salajna – Dolní Žandov|Salajna 12, 350 02 Dolní Žandov|120|250 let stará zemědělská usedlost a kulturní památka v unikátně dochovaném celku chebské lidové architektury, necelých 18 km od Chebu.|https://www.salajna.cz/|f63X9sySbY5xVAr2Jh2rPbSyTpvlrfeeG0kxq1yk.jpg 6xueA1vmv4ZaGBDN5mnWJuH9tAPxAF7RwhTTbqDw.jpg 675b30a0ea53e.jpg
+hrad-vildstejn|Hrad Vildštejn – Skalná|Pod Hradem 81, 351 34 Skalná|134|Zachovalý románský hrad z roku 1166 na žulové skále, obydlený až do 19. století.|https://www.vildstejn.cz/cs/|RAXNILOyB86PZWpq3nfldcUMwiYsKim2mkSubIoo.jpg 6787abb412826.jpg 6787abb46a116.jpg
+statek-bernard|Statek Bernard – Královské Poříčí|Šachetní 135, 357 41 Královské Poříčí|88|Ubytování, školicí prostory i restaurace na jednom místě – ideální pro firemní akce.|https://www.statek-bernard.cz/firemni-skoleni|TztxmCYf9Qs4AsRyqEFs2CQyzzpRypIkrGeoq4iA.jpg x0y9AChiymkfGARw0uqXJHAuUl55eNTZmxyWDyJ5.jpg 6787ac0731016.jpg
+alfa-club-sokolov|Alfa Club Sokolov|5. května 655, 356 01 Sokolov|200|Multižánrový klub pro koncerty, taneční večery, přednášky, besedy a další společenské akce.|https://www.mdksokolov.cz/|ZhGfDSFhFNvHb2KScE5yvIrrU6xXWKyAHpK5guoK.jpg 6759f874a5808.jpg 6787acbf5a666.jpg
+kulturni-dum-sokolov|Kulturní dům Sokolov|5. května 655, 356 01 Sokolov|1932|Víceúčelová stavba pro plesy, firemní večírky, pracovní meetingy, workshopy, koncerty a veletrhy.|https://www.mdksokolov.cz/|Ex1piQtmIxiz4BGfwgUzpdfLCxbmhPFDnl8MwXUd.jpg 3L3BWyiiW42456r1PC0CGtdwJGBdOXU7RBRNa29O.jpg CwwWaVuM5ZNE3v5J3XT7J7Nb9mBbAhxJT9ZCbzAu.jpg
+parkhotel-sokolov|Parkhotel Sokolov|Husovy sady 2044, 356 01 Sokolov|140|Hotel městského typu uprostřed zámeckého parku – jedinečné místo pro pracovní pobyty.|https://www.parkhotel-sokolov.cz/|A9oo1Zq7z7x3HEDafIJT5YOheAlV1P14YkxTERIJ.jpg 6787ad88dc426.jpg 6787ad8928a9e.jpg
+kulturni-dum-dvorana-v-lokti|Kulturní dům Dvorana v Lokti|Radniční 312, 357 33 Loket|380|Zrekonstruovaný kulturní dům v historickém Lokti se vstupní halou a hlavním sálem s jevištěm.|https://www.dvoranaloket.cz/|fxlb0qCQvzeu2EXJPhdS7iDo96jwpoVD2KRJR897.jpg ZSbGb87DbNKmRWlI8Ps0ZmlxBN79Nd7JjdyTilEi.jpg 6787adfa44f80.jpg
+loket-hotels-st-florian-cisar-ferdinand-a-hotel-u-bileho-kone|Loket Hotels – St. Florián, Císař Ferdinand a U Bílého koně|T. G. Masaryka 136, 357 33 Loket|180|Tři hotely na náměstí romantického Lokte, vzdálené od sebe jen 20–100 metrů.|https://www.hotel-loket.cz/|iqXnDv3zQtTV9ygTU2wJJJb4DHgXAHY0wCWpWsUe.jpg aHH89OzrXd9qWdemBGlT57m0j27WjnYx2tMAIYso.jpg b9CCcCt38rxa59Zaa5dZdYiCVePSnmiEE3Ygg0eL.jpg
+hrad-loket|Hrad Loket|Zámecká 67, 357 33 Loket|350|Středověký hrad na skalním ostrohu, ze tří stran obklopený řekou Ohří – srdce malebného městečka Loket nedaleko Karlových Varů.|https://www.hradloket.cz/|QC2P5eXmtB1XPOYCexXCkT5PDhJlbb4hA2c2nxZ0.jpg 6759fcc3d018d.jpg 6759fcc46f55a.jpg
+curie|Spa Complex Curie – Lázně Jáchymov|Agricolovo nám. 1036, 362 51 Jáchymov|100|Lázeňský komplex v centru Jáchymova – první radonové lázně na světě, založené roku 1906.|https://www.axxoshotels.com/cs/lazne-jachymov|QRGB80bQXzVPtSYfq7zStz1ZBIc6nkgYc9roMb5c.jpg hG3ShLUYtguWsxzOZj6wl8lAOKJsQ6k6IlLNqDZE.jpg RRotzjTZTzDjZGgqcknOyMSgpewdWmq2TEgenTPn.jpg
+astoria|Astoria Wellness hotel – Lázně Jáchymov|T. G. Masaryka 388, 362 51 Jáchymov|80|Wellness hotel v lázních s nejvyšší koncentrací radonu v minerální vodě ze všech evropských lázní.|https://www.axxoshotels.com/cs/lazne-jachymov|vObaBY2Z1DNwPhSSWJ0Zlo14Eo5ueXRqPteCJH4b.jpg 67dbd9c61eeb9.jpg 67dbd9c6a34a8.jpg
+behounek|Hotel Běhounek – Jáchymov|Lidická 1015, 362 51 Jáchymov|260|Funkcionalisticky laděná dominanta lázeňského Jáchymova z roku 1975 na svahu nad údolím.|https://www.axxoshotels.com/cs/lazne-jachymov|lWE69bMceB31lHS6u9wNNuGxqKDAQTQVrSXWyADs.jpg 67dbdaeee8189.jpg 67dbdaef73c2d.jpg
+radium-palace|Radium Palace – Lázně Jáchymov|T. G. Masaryka 403, 362 51 Jáchymov|130|Neoklasicistní hotel z roku 1912, vlajková loď jáchymovských lázní s více než stoletou historií.|https://www.axxoshotels.com/cs/lazne-jachymov|67dbdbb106ba0.jpg mqkQwhoyFGNyxHBuI5V2B5wTna15dTpGCHTRYFGf.jpg 67dbdbb12f0e7.jpg
+hotel-berghof|Hotel Berghof – Nové Město|Nové Město 45, 362 51 Jáchymov|30|Hotel v malebné přírodě na polosamotě v západní části Krušných hor nad lázeňským Jáchymovem.|https://www.hotel-berghof.cz/|gH9c1U0pbacgF1DpCzKUoXlYmx2F5DvPtJdbQKnZ.jpg 6GBRfyu2VRv3sJCKSLWLQK3qhpP0jBRUqtIlh0kP.jpg 678e18879a47e.jpg
+pivovar-cerveny-vlk|Pivovar Červený Vlk – Boží Dar|Boží Dar 279, 362 62 Boží Dar|90|Samostatný podkrovní sál pivovaru o ploše 160 m² pro 70 osob, s vlastní zvukovou aparaturou a výčepem.|https://cervenyvlk.cz/rent|WerJn7xC7YCANjKVV0Bj1tp9Na1CopZ0Yb8rem6z.avif pjQ3rbWFXtEM2l7C1gMMtRsh2Yn2VgARhOR11h7Y.avif JoeTrtdtMuf5i1bprVLL0s4TqixQ35I1quRj45Ef.avif
+hotel-praha-bozi-dar|Hotel Praha Boží Dar|Boží Dar 45, 363 01 Boží Dar|200|Hotel v centru Božího Daru přímo u lyžařského vleku, s krytým bazénem, saunami a wellness procedurami.|http://www.hotelpraha.cz/kongresy/|6YNIvU40YglwuS8AYaFrhcsWc88V6vAcmbPd6A5K.jpg 6VNwWyp3gqdSqmnOFoK5rXXtHc6YmE78Hfq7D8yl.jpg 678e19635c466.jpg
+hotel-svejk-bublava|Hotel Švejk Bublava|Bublava 245, 358 01 Kraslice|120|Hotel v lyžařském středisku Bublava v Krušných horách na hranici s Německem, ve sto let staré budově.|https://svejk-bublava.cz/|G6TyEt52bk8hfusXNotiMZmD2JSrW1f5dOfnsujr.jpg upCdBJ656l1JoeZg2VYaaHUNDUmr65JuZESXkUko.jpg wYDhUlCvWvTQqG3dNyIvaNiJX7EQHdrSemWaBkqG.jpg
+hotel-seifert|Hotel Seifert – Nové Hamry|Nové Hamry 133, 362 21 Nové Hamry|100|Zrekonstruovaný hotel v srdci Krušných hor pro odpočinek, aktivní pobyty, sport i společenské akce.|http://www.horskyhotelseifert.cz/|ec4xnrkJNk16Set21PLdAJ3WTzc0OJenuzDiHQwt.jpg 678e1a7480758.jpg 678e1a748e366.jpg
+spa-wellness-hotel-zamek-luzec|Spa & Wellness Hotel Zámek Lužec|Lužec 1, 362 25 Nová Role|162|Zámecký hotel pro odpočinek i pracovní setkání a obchodní akce, se dvěma konferenčními prostory.|https://zamek-luzec.cz/|6bwSxBoZ7sQ5zawpQ7KzumTAMYMrkHTcvRmyaFsL.jpg nzi65u4K9YCqBqm5BGIuPYWgS1oDCbEnoAm3wzZD.jpg 2kmjkWSfbwzzDkv5mQC9dmK34WE2A39GuvTWXBjO.jpg
+hotel-continental|Hotel Continental – Mariánské Lázně|Hlavní třída 230, 353 01 Mariánské Lázně|230|Velký historický sál „Divadlo Giuseppe Verdi“ v budově z doby před rokem 1890 – ideální prostor pro eventy na míru.|https://www.garzottohotels.cz/cs/hotel-continental-marianske-lazne/|nbTY9QKpmUO1DraIn2kFiQg9Z8JQ4EaQfP5EPLrr.jpg jSUTuN7V2hBbGhkhPdSHLbD98ujduIFALQy6dAx7.jpg tzKcvFNbfTUKyottNyTx3skoCOrpReMiPIH0jGAr.jpg
+hotel-krakonos|Hotel Krakonoš – Mariánské Lázně|Mariánské Lázně 660, 353 01 Mariánské Lázně|215|Hotel v klidném prostředí nad Mariánskými Lázněmi, cca 2 km od centra lázeňského města zapsaného na Seznam UNESCO.|https://www.hotelkrakonos.eu/|quJBmETNpYpG6hzvPvZFeQIJZKEDgTi231PbAjZU.webp TilAOVdE766IuQ3coHOaYMcyhNnPCbLo5ohd50pe.webp lvPI75uOPZ6t9gdOoazOUv1Ra48i8X9Jqw4zIQ1O.webp
+golf-hotel-morris|Golf hotel Morris – Mariánské Lázně|Zádub-Závišín 724, 353 01 Mariánské Lázně|120|Hotel ve staroanglickém stylu v rozlehlém parku nad městem, v těsné blízkosti golfového hřiště.|https://www.morrisgolfhotel.cz/|ONf6JbgnI6u0ksHEyCNfj1O6aU5YStBSmPWp47xr.webp L5Qd9VjcOpZNaQY0vjxSZLpqnwSBrH9HecP7WMHH.webp eEHddvuOLKdnsW7dHnb0VjU5OdqC5gnsNrHmALsg.webp
+hotel-queens-marianske-lazne|Hotel Queens Mariánské Lázně|Anglická 744/10, 353 01 Mariánské Lázně|40|Spojení moderního ubytování, zdravého životního stylu, sportovního vyžití a luxusního wellness.|https://www.hotelqueens.cz/|jr34XBMk5ABnHsIjLeRtYOLg1FhyzAPYn9D6QS1A.jpg IVf5pz5VkR2a04xKovcVsTYsce2VnB2HtJWGdKnc.jpg ucu97CSSaZccHJ8KoWEU4I51hZYvW6cqzvq1rWCC.jpg
+orea-spa-hotely|Orea Spa Hotely – Mariánské Lázně|Hlavní třída 61/66, 353 01 Mariánské Lázně|200|Hotely v centru Mariánských Lázní v blízkosti Zpívající fontány, kolonády, parku a minerálních pramenů.|https://www.orea.cz/spa-hotel-cristal/konference|m6NkLZUUpyNIuXvymnBlQcPpRXJDwJCMpWoFlp8j.webp EnvGXoEq7k0BW6TEGTlGiTrEeHedv56fCnsXEOSm.webp w2BmxzDJQvNmv91sKO7FdT3yftDmPd1Bxw1gTH0j.webp
+chateau-monty-spa-resort|Chateau Monty SPA Resort – Mariánské Lázně|Hlavní třída 121/46, 353 01 Mariánské Lázně|230|Diskrétní prostředí pro obchodní jednání, firemní prezentace i večírky – resort hostí i akce mezinárodního významu.|https://www.montymarienbad.com/|bRNrewo5hM2VG631ehybmDAey0DBtzRgb44NuFAn.webp 6761e84b6f15a.jpg 6761e84c30625.jpg
+nove-lazne-ensana-health-spa-hotel|Nové Lázně Ensana Health Spa Hotel – Mariánské Lázně|Reitenbergerova 53, 353 01 Mariánské Lázně|1080|Jedna z nejkrásnějších budov Mariánských Lázní – lázeňský komplex s 225 luxusními pokoji a Eduardovou knihovnou pro menší skupiny.|https://ensanahotels.com/cs|678e1c075c19e.webp IeSFbp88r9CuHPnQezs9da6L1CkBv8ztgwvS6mYB.jpg 678e1c071068d.webp
+ensana-butterfly|Ensana Health Spa Hotel Butterfly – Mariánské Lázně|Hlavní 655, 353 01 Mariánské Lázně|100|Hotel s moderní atmosférou obklopený parky, specializovaný na lázeňskou léčbu, rekreaci a firemní akce.|https://ensanahotels.com/cs/hotely/butterfly|FvHnF6qU7dJH2fOf711HLV88L9cY7QqDlUGYESil.webp 678e1c50dc722.webp 678e1c5177547.webp
+ensana-health-spa-hotels|Ensana Společenský dům Casino – Mariánské Lázně|Reitenbergerova 53, 353 01 Mariánské Lázně|1030|Kulturní a kongresové centrum v italské renesanci z let 1899–1901 pro konference, odborná setkání i kulturní akce.|https://ensanahotels.com/cs/hotely/nove-lazne/udalosti|67ed8030bae66.jpg 67ed8030e4092.jpg 67ed80310deae.jpg
+grandhotel-pupp|Grandhotel Pupp – Karlovy Vary|Mírové nám. 2, 360 01 Karlovy Vary|750|Ikonický hotel s monumentálním Slavnostním sálem – architektonická perla Karlových Varů s neopakovatelným geniem loci, salonky pro školení i konference.|https://www.pupp.cz/|5lgG2r7haDlXbWpUx4byhcri8gEvyr6MLFPMqwfY.jpg zocNNV3mD643qWIjZWndDqEzkjSzPLpxDOoRZ3Kr.jpg XSOyZdfQVBBRYJFUPatw4qEJmvPWVrDXA9nQVWUe.jpg
+alzbetiny-lazne|Alžbětiny lázně – Karlovy Vary|Smetanovy sady 1145/1, 360 01 Karlovy Vary|120|Kouzelná poloha a společenský sál pro slavnostní, firemní i soukromé akce.|https://spa5.cz/|6793d74f26541.jpeg 6793d74ec66f2.jpeg 6793d74f6cadd.JPG
+cisarske-lazne|Císařské lázně – Karlovy Vary|Mariánskolázeňská 2, 360 01 Karlovy Vary|300|Národní kulturní památka mezinárodního významu, která nese odkaz „zlatého věku“ evropského lázeňství – včetně oceňovaného sálu Atrium.|https://cisarskelazne.cz/|SlrInaGh0wRtP9lQZYZlO59OjtHMFm5h1NwDxf1l.jpg ZW75rJI4KBbwyIuoShvnrWidbRsJHqpJhmoZ9LDO.jpg 678e1e61a45e3.jpg
+honour-grace-hotel|Honour & Grace Hotel – Horní Žďár|Horní Žďár 31, 363 01 Horní Žďár|60|Prvotřídní hotel pro školení, teambuildingy, semináře, obchodní jednání, prezentace i oslavy.|https://www.honourandgrace.com/|Ex7YRiicC6ofP3dqQKswdfffGf5cluiUZMq10j1u.jpg 6761e795de793.jpg
+hotel-thermal|Hotel Thermal – Karlovy Vary|Ivana Petroviče Pavlova 2001/11, 360 01 Karlovy Vary|2000|Největší kongresové centrum v západních Čechách – prostory, catering, technické zajištění i doprovodný program.|https://www.thermal.cz/|Oe5qEo3CkaguhBMHwX47Cbr0iaVcz3MJogWgrGj9.jpg qYKnctrKBgEPzOhYmRz5xrZ2NlHvwCrsBW1pTT40.jpg JFRe32Hna199RcHNCboeDCTFe6Krk3EIgM0E4fgo.jpg
+grandhotel-ambassador-narodni-dum|Grandhotel Ambassador Národní dům – Karlovy Vary|T. G. Masaryka 1088/24, 360 01 Karlovy Vary|800|Architektonický skvost vídeňských architektů Fellnera a Helmera – světoznámé historicko-společenské centrum v samém centru Karlových Varů.|https://www.grandhotel-ambassador.cz/|98YsT3rHw6r4229QgjsDwZEj4RI4Wz75YaTkzGpd.jpg k4SUitPmBvWdLTUcEfer8ICtfflhcARFRUqB1OLE.jpg bvY3bMskcfIjCtAxSvSnTGlLHJvXijketzFkgLso.jpg`;
+
+const AIMG='https://www.carlsbad-convention.cz/images/activity/';
+const ACT_CATS={wellness:'Lázně a wellness',tour:'Prohlídky a exkurze',castle:'Hrady, zámky, statky, pivovary',sport:'Sport a adrenalin'};
+const ACTIVITIES=[
+['saunia','wellness','Saunia Thermal Resort','Termální a saunový svět v Karlových Varech – relaxace po pracovním programu.','https://thermal.saunia.cz/','saunia.jpg'],
+['agricola','wellness','Aquacentrum Agricola, Jáchymov','Bazény a saunový svět v lázeňském Jáchymově.','https://www.axxoshotels.com/cs/agricola','jachymov-sauna.jpg'],
+['plynove-jezirko','wellness','Mariino plynové jezírko – Mariánské Lázně','Unikátní suchá plynová koupel v Centrálních lázních.','https://tour.360grad-team.com/cs/vt/RgdFCR2HLf/d/69503/siv/1','plynove-jezirko.jpg'],
+['becherovka','tour','Dům Becherovky','Prohlídka v původních sklepích s ochutnávkou slavného bylinného likéru.','https://www.becherovka.com/','becherovka.jpg'],
+['thun','tour','Porcelánka Thun Nová Role','Exkurze do výroby porcelánu s tradicí od roku 1794.','https://www.thun.cz/cz/info/2-nova-role.html','thun.jpg'],
+['moser','tour','Sklárna Moser Karlovy Vary','Prohlídka sklárny a muzea – mistři sklaři při práci u pece.','https://www.moser.com/','moser.jpg'],
+['vridlo','tour','Podzemí Vřídla','Prohlídka podzemí Vřídelní kolonády a zdroje nejsilnějšího karlovarského pramene.','https://www.karlovyvary.cz/cs/podzemi-vridelni-kolonady','podzemi-vridla.jpg'],
+['cisarske-tours','tour','Prohlídkové trasy v Císařských lázních','Komentované prohlídky národní kulturní památky.','https://cisarskelazne.cz/tours','cisarske-prohlidky2.jpg'],
+['hornictvi','tour','Hornické památky Krušnohoří','Doly a hornická krajina zapsaná na Seznam UNESCO.','https://montanregion.cz/cs/','hornici.jpg'],
+['vanocni-dum','tour','Vánoční dům','Výroba a malování ručně foukaných vánočních ozdob.','https://www.vanocnidum.cz/','vanocni-dum.jpg'],
+['loket','castle','Hrad Loket','Středověký hrad nad Ohří s tematickými programy a prohlídkami.','https://www.hradloket.cz/','loket.jpg'],
+['becov','castle','Zámek a hrad Bečov nad Teplou','Domov relikviáře sv. Maura, druhé nejcennější movité památky v ČR.','https://www.zamek-becov.cz/','becov.jpg'],
+['kynzvart','castle','Zámek Kynžvart','Empírový zámek kancléře Metternicha s anglickým parkem.','https://zamek-kynzvart.cz/','kynzvart.jpg'],
+['farma-hory','castle','Farma Hory','Zážitkový program na farmě u Karlových Varů.','https://www.farma-hory.cz/','farma-hory.jpg'],
+['statek-bernard','castle','Statek Bernard','Rodinný statek s pivovarem, restaurací a programy pro skupiny.','https://www.statek-bernard.cz/','statek-bernard.jpg'],
+['statek-salajna','castle','Statek Salajna','Památkově chráněná usedlost chebské lidové architektury.','https://www.salajna.cz/','statek-salajna.jpg'],
+['pivovar-chyse','castle','Zámecký pivovar Chyše','Exkurze a degustace v historickém zámeckém pivovaru.','https://cestazapivem.cz/pivovar/zamecky-pivovar-chyse/','pivovar-chyse.jpg'],
+['pivovar-florian','castle','Pivovar Svatý Florian','Minipivovar v historickém Lokti s exkurzí a degustací.','https://cestazapivem.cz/pivovar/pivovar-svaty-florian-loket/','pivovar-florian.jpg'],
+['pivovar-kynsperk','castle','Kynšperský pivovar','Tradiční pivovar nad Ohří s prohlídkou výroby.','https://cestazapivem.cz/pivovar/kynspersky-pivovar-kynsperk-nad-ohri/','pivovar-kynsperk.jpg'],
+['pivovar-vlk','castle','Pivovar Červený Vlk','Horský pivovar na Božím Daru – degustace i akce pro skupiny.','https://cestazapivem.cz/pivovar/pivovar-cerveny-vlk/','pivovar-vlk.jpg'],
+['golf','sport','Golf – 10 golfových hřišť','Region s nejvyšší hustotou golfových hřišť v ČR.','https://www.karlovyvary.cz/cs/golf','golf.jpg'],
+['motokary','sport','Motokáry','Motokárový závod pro celý tým ve Fun aréně Cheb.','https://www.funarenacheb.cz/','motokary.jpg'],
+['lanove-centrum','sport','Lanové centrum','Přírodní lanové centrum Svatý Linhart u Karlových Varů.','https://www.llpkv.cz/svaty-linhart/prirodni-lanove-centrum','lanove-centrum.jpg'],
+['voda','sport','Vodácké aktivity na Ohři','Splutí řeky Ohře – oblíbený teambuilding v přírodě.','https://zivykraj.cz/aktivity-a-zazitky/letni-sporty/vodacka-turistika/','vodacke-aktivity.jpg'],
+['paintball','sport','Paintball','Týmová hra v Paintball aréně Cheb.','https://www.paintballarenacheb.cz/','pintball.jpg'],
+['lety','sport','Vyhlídkové lety','Zážitkové lety z letiště Karlovy Vary nad lázeňskou krajinou.','https://www.airport-k-vary.cz/cs/zazitkove-lety/','vyhlidkove-lety.jpg'],
+['nordic','sport','Nordic walking','Vycházky s instruktorem po lázeňských lesích.','http://www.nwkv.cz/','nordicwalking.jpg'],
+['treasure','sport','Treasure hunt – lov pokladů','Týmová hra ulicemi Karlových Varů plná úkolů a šifer.','https://hotrock.cz/teambuilding/11876-treasure-hunt-karlovy-vary.html','treasure-hunt.jpg']
+].map(a=>({id:a[0],cat:a[1],name:a[2],desc:a[3],web:a[4],img:AIMG+a[5]}));
+
+const LIMG='https://www.carlsbad-convention.cz/images/e/';
+const LOCATIONS=[
+{id:'kv',name:'Karlovy Vary',img:LIMG+'1.jpg',kw:['Karlovy Vary','Dalovice','Otovice','Sadov','Březová','Kyselka','Nová Role','Bečov','Horní Žďár','Toužim','Valeč','Otročín','Vojkovice'],
+ desc:'Největší české lázeňské město s šestisetletou tradicí v údolí řeky Teplé, od roku 2021 součást památky UNESCO Slavné lázně Evropy. Vlastní mezinárodní letiště, cca 120 km od Prahy.',
+ facts:['Termální prameny a kolonády','Architektura Fellnera a Helmera','Moser, Thun, Becherovka','Mezinárodní letiště']},
+{id:'ml',name:'Mariánské Lázně',img:LIMG+'3.jpg',kw:['Mariánské Lázně'],
+ desc:'Elegantní lázeňské město v zeleni Slavkovského lesa s desítkami léčivých pramenů, Zpívající fontánou a památkou UNESCO.',
+ facts:['Zpívající fontána a kolonáda','CHKO Slavkovský les','Golf s tradicí od 1905','Památka UNESCO']},
+{id:'fl',name:'Františkovy Lázně',img:LIMG+'2.jpg',kw:['Františkovy Lázně'],
+ desc:'Klasicistní lázeňské město s historickým jádrem chráněným jako městská památková rezervace, v blízkosti přírodní rezervace SOOS.',
+ facts:['Empírová architektura','NPR SOOS','Komorní hůrka','Památka UNESCO']},
+{id:'cheb',name:'Cheb',img:LIMG+'4.jpg',kw:['Cheb','Žandov','Skalná','Kynšperk','Nový Kostel','Hazlov'],
+ desc:'Historické příhraniční město s chebským hradem a Špalíčkem, výchozí bod pro výlety k přehradám Jesenice a Skalka.',
+ facts:['Chebský hrad a Špalíček','Přehrada Skalka','Blízko hranic s Německem']},
+{id:'jach',name:'Jáchymov',img:LIMG+'5.jpg',kw:['Jáchymov'],
+ desc:'První radonové lázně na světě a historické hornické město v Krušných horách, u dolní stanice lanovky na Klínovec.',
+ facts:['Radonové lázně','Hornický region UNESCO','Lanovka na Klínovec']},
+{id:'ostrov',name:'Ostrov',img:LIMG+'6.jpg',kw:['Ostrov','Krásný Les'],
+ desc:'Město se zámkem, zámeckým parkem a klášterním areálem s kaplí sv. Anny, na úpatí Krušných hor.',
+ facts:['Zámek a zámecký park','Klášterní areál','Videomapping v kapli sv. Anny']},
+{id:'kh',name:'Krušné hory',img:'',kw:['Boží Dar','Abertamy','Kraslice','Nové Hamry','Nové Město'],
+ desc:'Hornatá krajina na hranici s Německem – lyžování, cyklistika, běžky a hornické památky zapsané na Seznam UNESCO.',
+ facts:['Klínovec a Boží Dar','Hornický region UNESCO','Aktivity v létě i zimě']},
+{id:'sokolov',name:'Sokolov',img:'',kw:['Sokolov','Horní Slavkov','Královské Poříčí'],
+ desc:'Město v údolí Ohře s kulturním zázemím a dobrou dostupností do Lokte, Karlových Varů i Chebu.',
+ facts:['Kulturní dům pro velké akce','Blízko Lokte']},
+{id:'loket',name:'Loket',img:'',kw:['Loket'],
+ desc:'Romantické městečko obtékané Ohří, nad nímž se tyčí středověký hrad – „klíč ku Království českému“.',
+ facts:['Hrad Loket','Řeka Ohře','Historické náměstí']}
+];
+
+const LOGO_BASE='https://www.carlsbad-convention.cz/images/';
+
+</script>
+<script>
+/* ---------- texty nabídky v jazycích ---------- */
+const L={
+cs:{offer:'Nabídka',for:'Nabídka pro',date:'Termín',pax:'Počet osob',loc:'Lokalita',type:'Typ akce',reqsH:'Shrnutí zadání',reqs:'Vaše požadavky',progH:'Průběh akce',prog:'Navržený program',venH:'Tipy na místo konání',ven:'Doporučené prostory',actH:'Incentivní tipy',act:'Doprovodné aktivity',aboutH:'Destinace',about:'O lokalitě',budH:'Kalkulace',bud:'Orientační kalkulace',contactH:'Jsme tu pro Vás',contact:'Kontakt',cap:'Kapacita',persons:'osob',web:'Web partnera',ccb:'Profil na CCB',actsHere:'Aktivity a program na místě',why:'Proč doporučujeme',price:'Cena',valid:'Platnost nabídky',no:'Nabídka č.',introDefault:'děkujeme za Vaši poptávku. Na základě zaslaných požadavků jsme pro Vás připravili výběr prostor a doprovodných aktivit v Karlovarském kraji. Rádi Vám pomůžeme s dalším plánováním.',dear:'Dobrý den',free:'Služby Carlsbad Convention Bureau jsou bezplatné a neutrální – propojíme Vás s ověřenými místními partnery.',more:'Více informací',tip:'Tip',total:'Celkem',defTitle:'Vaše akce v Karlovarském kraji'},
+en:{offer:'Proposal',for:'Proposal for',date:'Date',pax:'Participants',loc:'Location',type:'Event type',reqsH:'Brief',reqs:'Your requirements',progH:'Schedule',prog:'Proposed programme',venH:'Venue ideas',ven:'Recommended venues',actH:'Incentive ideas',act:'Supporting activities',aboutH:'Destination',about:'About the location',budH:'Budget',bud:'Indicative budget',contactH:'We are here for you',contact:'Contact',cap:'Capacity',persons:'people',web:'Partner website',ccb:'CCB profile',actsHere:'Activities on site',why:'Why we recommend it',price:'Price',valid:'Valid until',no:'Proposal no.',introDefault:'thank you for your enquiry. Based on your requirements we have prepared a selection of venues and activities in the Karlovy Vary Region. We will be happy to help you with further planning.',dear:'Dear',free:'Carlsbad Convention Bureau services are free of charge and neutral – we connect you with trusted local partners.',more:'More information',tip:'Option',total:'Total',defTitle:'Your event in the Karlovy Vary Region'},
+de:{offer:'Angebot',for:'Angebot für',date:'Termin',pax:'Teilnehmer',loc:'Ort',type:'Art der Veranstaltung',reqsH:'Ihre Anfrage',reqs:'Ihre Anforderungen',progH:'Ablauf',prog:'Vorgeschlagenes Programm',venH:'Tagungsorte',ven:'Empfohlene Locations',actH:'Incentive-Tipps',act:'Rahmenprogramm',aboutH:'Destination',about:'Über den Ort',budH:'Kalkulation',bud:'Unverbindliche Kalkulation',contactH:'Wir sind für Sie da',contact:'Kontakt',cap:'Kapazität',persons:'Personen',web:'Website des Partners',ccb:'CCB-Profil',actsHere:'Aktivitäten vor Ort',why:'Warum wir es empfehlen',price:'Preis',valid:'Gültig bis',no:'Angebot Nr.',introDefault:'vielen Dank für Ihre Anfrage. Auf Grundlage Ihrer Anforderungen haben wir eine Auswahl an Locations und Aktivitäten in der Region Karlsbad zusammengestellt. Gerne unterstützen wir Sie bei der weiteren Planung.',dear:'Guten Tag',free:'Die Leistungen des Carlsbad Convention Bureau sind kostenlos und neutral – wir vermitteln Ihnen bewährte lokale Partner.',more:'Mehr Informationen',tip:'Tipp',total:'Gesamt',defTitle:'Ihre Veranstaltung in der Region Karlsbad'}
+};
+
+/* ---------- katalog ---------- */
+const VENUES=VENUES_RAW.trim().split('\n').map(l=>{const p=l.split('|');return{slug:p[0],name:p[1],addr:p[2],cap:+p[3],desc:p[4],web:p[5],imgs:(p[6]||'').trim()?p[6].trim().split(/\s+/).map(s=>IMG+s):[]}});
+function locOf(v){const s=v.name+' '+v.addr;for(const l of LOCATIONS)if(l.kw.some(k=>s.includes(k)))return l.id;return 'kv'}
+VENUES.forEach(v=>v.loc=locOf(v));
+const LOCMAP=Object.fromEntries(LOCATIONS.map(l=>[l.id,l]));
+const ACTMAP=Object.fromEntries(ACTIVITIES.map(a=>[a.id,a]));
+const VMAP=Object.fromEntries(VENUES.map(v=>[v.slug,v]));
+function locImg(id){const l=LOCMAP[id];if(!l)return'';if(l.img)return l.img;const v=VENUES.find(v=>v.loc===id&&v.imgs.length);return v?v.imgs[0]:''}
+
+/* ---------- stav ---------- */
+const uid=()=>Math.random().toString(36).slice(2,9);
+const today=()=>{const d=new Date();return d.getDate()+'. '+(d.getMonth()+1)+'. '+d.getFullYear()};
+function blank(){return{id:uid(),lang:'cs',offerNo:'',offerDate:today(),validity:'',
+ client:{org:'',person:'',email:''},event:{title:'',type:'',date:'',pax:'',loc:'kv',locCustom:''},
+ inquiry:'',intro:'',heroUrl:'',program:[],tips:[],acts:[],customActs:[],budget:[],budgetNote:'',
+ showAbout:true,contact:{name:'Karolína Nožičková',role:'Carlsbad Convention Bureau',email:'info@carlsbad-convention.cz',phone:'+420 777 486 093'},
+ logos:{ccb:true,kv:true,zivy:true,kraj:true,ct:true},extraLogo:''}}
+function tipFromVenue(v){return{src:v.slug,name:v.name,loc:v.loc,addr:v.addr,cap:v.cap,desc:v.desc,web:v.web,ccb:'https://www.carlsbad-convention.cz/prostory/'+v.slug,imgs:v.imgs.slice(0,3),acts:[],actsCustom:'',note:'',price:''}}
+function demo(){const s=blank();Object.assign(s,{offerNo:'2026/001',validity:'31. 1. 2027',
+ client:{org:'Ukázková společnost s.r.o.',person:'paní Nováková',email:'novakova@example.com'},
+ event:{title:'Výroční konference a firemní večer',type:'Konference + teambuilding',date:'14.–16. 5. 2027',pax:'120',loc:'kv',locCustom:''},
+ inquiry:'Konferenční sál pro 120 osob, divadelní uspořádání\nUbytování 2 noci, ideálně v jednom hotelu\nGalavečer s rautem první den\nTeambuildingová aktivita na odpoledne druhého dne\nDostupnost z Prahy, parkování pro autobus',
+ program:[{day:'Den 1 – čtvrtek',time:'12:00',text:'Příjezd, ubytování, oběd'},{day:'Den 1 – čtvrtek',time:'14:00',text:'Zahájení konference'},{day:'Den 1 – čtvrtek',time:'19:30',text:'Galavečer s rautem'},{day:'Den 2 – pátek',time:'09:00',text:'Konferenční blok'},{day:'Den 2 – pátek',time:'14:00',text:'Teambuilding – Treasure hunt ulicemi Karlových Varů'},{day:'Den 3 – sobota',time:'10:00',text:'Prohlídka Domu Becherovky, odjezd'}],
+ tips:[tipFromVenue(VMAP['grandhotel-pupp']),tipFromVenue(VMAP['cisarske-lazne'])],
+ acts:['becherovka','moser','treasure','vridlo'],
+ budget:[{item:'Pronájem sálu (2 dny)',price:'dle poptávky'},{item:'Ubytování 120 osob / 2 noci',price:'dle poptávky'}],
+ budgetNote:'Ceny upřesní jednotliví partneři na základě finálního zadání.',
+ contact:{name:'Karolína Nožičková',role:'Carlsbad Convention Bureau',email:'info@carlsbad-convention.cz',phone:'+420 777 486 093'}});
+ s.tips[0].acts=['becherovka','moser'];s.tips[0].note='Reprezentativní Slavnostní sál pro konferenci i galavečer, ubytování na jednom místě.';
+ s.tips[1].acts=['cisarske-tours'];s.tips[1].note='Unikátní historické prostředí pro slavnostní večer.';return s}
+
+const KEY='ccb_nabidky_v1';let DB={},S;
+function load(){try{DB=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){DB={}}
+ let cur;try{cur=localStorage.getItem(KEY+'_cur')}catch(e){}
+ S=DB[cur]||Object.values(DB)[0]||demo();norm(S)}
+function norm(s){const b=blank();for(const k in b)if(s[k]===undefined)s[k]=b[k];for(const k of['client','event','contact','logos'])s[k]=Object.assign({},b[k],s[k]);if(!s.contact.name||s.contact.name==='Jméno Příjmení')s.contact.name='Karolína Nožičková'}
+let saveT;function save(now){clearTimeout(saveT);saveT=setTimeout(()=>{DB[S.id]=S;S.updated=Date.now();
+ try{localStorage.setItem(KEY,JSON.stringify(DB));localStorage.setItem(KEY+'_cur',S.id);$('#savedInfo').textContent='Uloženo '+new Date().toLocaleTimeString('cs-CZ',{hour:'2-digit',minute:'2-digit'})}
+ catch(e){$('#savedInfo').textContent='⚠ Nelze uložit do prohlížeče (moc fotek?) – použijte „Uložit soubor“'}fillOpen()},now?0:400)}
+
+/* ---------- pomocné ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=s=>{s=String(s||'').trim();if(!s)return'';if(/^(https?:|data:image\/)/i.test(s))return s;if(/^[\w.-]+\.[a-z]{2,}/i.test(s))return'https://'+s;return''};
+function getP(o,p){return p.split('.').reduce((a,k)=>a==null?a:a[k],o)}
+function setP(o,p,v){const ks=p.split('.');const last=ks.pop();const t=ks.reduce((a,k)=>a[k],o);t[last]=v}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2200)}
+function slug(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\w\s-]/g,'').trim().replace(/\s+/g,' ')}
+function readImg(file){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const m=1600,sc=Math.min(1,m/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=im.width*sc;c.height=im.height*sc;c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.82))};im.onerror=()=>res(null);im.src=r.result};r.readAsDataURL(file)})}
+
+/* ---------- vykreslení nabídky ---------- */
+function renderOffer(s){
+ const t=L[s.lang]||L.cs,e=s.event,loc=LOCMAP[e.loc];
+ const locName=e.loc==='custom'?e.locCustom:(loc?loc.name:'');
+ const hero=url(s.heroUrl)||(e.loc!=='custom'&&locImg(e.loc))||(s.tips[0]&&s.tips[0].imgs[0])||'';
+ let h=`<div class="ofr"><header class="hero" style="background-image:url('${esc(hero)}')"><div class="wrap topbar">`+
+  (s.logos.ccb?`<img src="${LOGO_BASE}logo-white.svg" alt="Carlsbad Convention Bureau">`:'<span></span>')+
+  `<div class="meta">${s.offerNo?`<b>${esc(t.no)} ${esc(s.offerNo)}</b>`:`<b>${esc(t.offer)}</b>`}${esc(s.offerDate)}</div></div>
+  <div class="wrap hero-body">${s.client.org?`<div class="eyebrow">${esc(t.for)} ${esc(s.client.org)}</div>`:''}
+  <h1>${esc(e.title||t.defTitle)}</h1>${locName?`<p class="hero-sub">${esc(locName)}${e.loc!=='custom'?' · Karlovarský kraj':''}</p>`:''}</div></header>`;
+ const facts=[[t.date,e.date],[t.pax,e.pax?(e.pax+' '+t.persons):''],[t.loc,locName],[t.type,e.type]].filter(f=>f[1]);
+ if(facts.length)h+=`<div class="wrap facts"><div class="facts-card" style="grid-template-columns:repeat(${facts.length},1fr)">${facts.map(f=>`<div class="fact"><small>${esc(f[0])}</small><span>${esc(f[1])}</span></div>`).join('')}</div></div>`;
+ const intro=s.intro.trim()||((s.client.person?t.dear+' '+s.client.person+',\n':t.dear+',\n')+t.introDefault);
+ h+=`<section class="wrap"><p class="intro">${esc(intro)}</p></section>`;
+ const reqs=s.inquiry.split('\n').map(x=>x.replace(/^\s*([-•*–]|\d+[.)])\s*/,'').trim()).filter(Boolean);
+ if(reqs.length)h+=`<section class="wrap"><div class="sec-head"><small>${t.reqsH}</small><h2>${t.reqs}</h2></div><div class="reqs${reqs.length<4?' single':''}">${reqs.map(r=>`<div class="req">${esc(r)}</div>`).join('')}</div></section>`;
+ const prog=s.program.filter(p=>p.text||p.time);
+ if(prog.length){const days=[];prog.forEach(p=>{let d=days.find(x=>x.n===(p.day||''));if(!d)days.push(d={n:p.day||'',r:[]});d.r.push(p)});
+  h+=`<section class="wrap"><div class="sec-head"><small>${t.progH}</small><h2>${t.prog}</h2></div>${days.map(d=>`<div class="day">${d.n?`<h3>${esc(d.n)}</h3>`:''}<div class="tl">${d.r.map(r=>`<div class="tl-row"><b>${esc(r.time)}</b><span>${esc(r.text)}</span></div>`).join('')}</div></div>`).join('')}</section>`}
+ if(s.tips.length){h+=`<section class="wrap"><div class="sec-head"><small>${t.venH}</small><h2>${t.ven}</h2></div><div>`;
+  s.tips.forEach((v,i)=>{const im=v.imgs.slice(0,3).map(url).filter(Boolean);
+   const acts=v.acts.map(id=>ACTMAP[id]).filter(Boolean);const cust=(v.actsCustom||'').split('\n').map(x=>x.trim()).filter(Boolean);
+   h+=`<article class="venue"><div class="gal n${Math.min(im.length,3)}">${im.length?im.map(x=>`<img src="${esc(x)}" alt="${esc(v.name)}" loading="lazy">`).join(''):esc(v.name)}</div>
+   <div class="v-body"><div class="v-num">${t.tip} ${i+1}${v.loc&&LOCMAP[v.loc]?' · '+esc(LOCMAP[v.loc].name):''}</div><h3>${esc(v.name)}</h3>
+   <div class="v-meta">${v.cap?`<span>${t.cap}: <b>${esc(v.cap)} ${t.persons}</b></span>`:''}${v.addr?`<span>${esc(v.addr)}</span>`:''}</div>
+   ${v.desc?`<p class="v-desc">${esc(v.desc)}</p>`:''}${v.note?`<div class="why"><b>${t.why}</b>${esc(v.note)}</div>`:''}
+   ${acts.length||cust.length?`<div class="chips-t">${t.actsHere}</div><div class="chips">${acts.map(a=>`<a class="chip" href="${esc(a.web)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join('')}${cust.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>`:''}
+   ${v.price?`<div class="price">${t.price}: <b>${esc(v.price)}</b></div>`:''}
+   <div class="btns">${url(v.web)?`<a class="btn" href="${esc(url(v.web))}" target="_blank" rel="noopener">${t.web} ↗</a>`:''}${url(v.ccb)?`<a class="btn ghost" href="${esc(url(v.ccb))}" target="_blank" rel="noopener">${t.ccb} ↗</a>`:''}</div></div></article>`});
+  h+='</div></section>'}
+ const acts=s.acts.map(id=>ACTMAP[id]).filter(Boolean).map(a=>({...a,catN:ACT_CATS[a.cat]})).concat(s.customActs.filter(c=>c.name).map(c=>({...c,img:url(c.img),catN:''})));
+ if(acts.length)h+=`<section class="wrap"><div class="sec-head"><small>${t.actH}</small><h2>${t.act}</h2></div><div class="acts">${acts.map(a=>`<div class="act">${a.img?`<img src="${esc(a.img)}" alt="${esc(a.name)}" loading="lazy">`:''}<div>${a.catN&&s.lang==='cs'?`<small>${esc(a.catN)}</small>`:''}<h4>${esc(a.name)}</h4>${a.desc?`<p>${esc(a.desc)}</p>`:''}${url(a.web)?`<a href="${esc(url(a.web))}" target="_blank" rel="noopener">${t.more} ↗</a>`:''}</div></div>`).join('')}</div></section>`;
+ if(s.showAbout&&loc&&e.loc!=='custom')h+=`<section class="wrap"><div class="about"><div><div class="sec-head"><small>${t.aboutH}</small><h2>${esc(loc.name)}</h2></div><p>${esc(loc.desc)}</p><ul>${loc.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>${locImg(loc.id)?`<img src="${esc(locImg(loc.id))}" alt="${esc(loc.name)}">`:''}</div></section>`;
+ const bud=s.budget.filter(b=>b.item||b.price);
+ if(bud.length||s.budgetNote)h+=`<section class="wrap"><div class="sec-head"><small>${t.budH}</small><h2>${t.bud}</h2></div>${bud.length?`<table class="budget">${bud.map(b=>`<tr><td>${esc(b.item)}</td><td>${esc(b.price)}</td></tr>`).join('')}</table>`:''}${s.budgetNote?`<p class="note">${esc(s.budgetNote)}</p>`:''}</section>`;
+ const c=s.contact;
+ h+=`<div class="wrap"><div class="contact"><div><div class="sec-head" style="margin:0"><small style="color:#8db5e3">${t.contactH}</small><h2>${t.contact}</h2></div><p>${t.free}</p>${s.validity?`<p><b>${t.valid}:</b> ${esc(s.validity)}</p>`:''}</div>
+ <div class="person">${c.name?`<b>${esc(c.name)}</b>`:''}${c.role?`<span>${esc(c.role)}</span>`:''}${c.email?`<div><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></div>`:''}${c.phone?`<div><a href="tel:${esc(c.phone.replace(/\s/g,''))}">${esc(c.phone)}</a></div>`:''}<div><a href="https://www.carlsbad-convention.cz/" target="_blank" rel="noopener">www.carlsbad-convention.cz</a></div></div></div></div>`;
+ const lg=[];
+ if(s.logos.ccb)lg.push(`<a class="main" href="https://www.carlsbad-convention.cz/" target="_blank" rel="noopener"><img class="ccb" src="${LOGO_BASE}logo-white.svg" alt="Carlsbad Convention Bureau"></a>`);
+ if(s.logos.kv)lg.push(`<a href="https://www.karlovyvary.cz/" target="_blank" rel="noopener"><img class="sm" src="${LOGO_BASE}partners/karlovyvary.svg" alt="Karlovy Vary"></a>`);
+ if(s.logos.zivy)lg.push(`<a href="https://zivykraj.cz/" target="_blank" rel="noopener"><img src="${LOGO_BASE}partners/zivy-kraj-white.svg" alt="Živý kraj"></a>`);
+ if(s.logos.kraj)lg.push(`<a href="https://www.kr-karlovarsky.cz/" target="_blank" rel="noopener"><img src="${LOGO_BASE}partners/kv-kraj-white.svg" alt="Karlovarský kraj"></a>`);
+ if(s.logos.ct)lg.push(`<a href="https://www.czechtourism.cz/" target="_blank" rel="noopener"><img class="sm" src="${LOGO_BASE}partners/czechtourism.svg" alt="Czech Convention Bureau – CzechTourism"></a>`);
+ if(url(s.extraLogo))lg.push(`<img class="raw" src="${esc(url(s.extraLogo))}" alt="">`);
+ h+=`<footer><div class="wrap">${lg.length?`<div class="logos">${lg.join('')}</div>`:''}<div class="foot"><span>Carlsbad Convention Bureau, o.p.s. · Husovo náměstí 270/2, 360 01 Karlovy Vary</span><span><a href="mailto:info@carlsbad-convention.cz">info@carlsbad-convention.cz</a> · +420 777 486 093</span></div></div></footer></div>`;
+ return h}
+
+let pvT;function renderPv(){clearTimeout(pvT);pvT=setTimeout(()=>{$('#pv').innerHTML=renderOffer(S)},120)}
+
+/* ---------- editor ---------- */
+let F={loc:'',min:'',q:''};
+const inp=(k,lab,ph='',type='text')=>`<label class="f"><span>${lab}</span><input type="${type}" data-k="${k}" value="${esc(getP(S,k))}" placeholder="${esc(ph)}"></label>`;
+const ta=(k,lab,ph='',rows=4)=>`<label class="f"><span>${lab}</span><textarea data-k="${k}" rows="${rows}" placeholder="${esc(ph)}">${esc(getP(S,k))}</textarea></label>`;
+const locOpts=(sel,withCustom)=>LOCATIONS.map(l=>`<option value="${l.id}"${sel===l.id?' selected':''}>${l.name}</option>`).join('')+(withCustom?`<option value="custom"${sel==='custom'?' selected':''}>Jiná (vlastní název)</option>`:'');
+const actSelect=i=>`<select class="inp" data-act="tipActAdd" data-i="${i}"><option value="">+ přidat aktivitu z katalogu…</option>${Object.entries(ACT_CATS).map(([c,n])=>`<optgroup label="${n}">${ACTIVITIES.filter(a=>a.cat===c).map(a=>`<option value="${a.id}">${esc(a.name)}</option>`).join('')}</optgroup>`).join('')}</select>`;
+
+function renderEd(){
+ const e=S.event;const open=(id)=>OPEN.has(id)?' open':'';
+ let h=`<details class="box" data-id="inq"${open('inq')}><summary>1 · Zaslaná poptávka <em>vložit & předvyplnit</em></summary><div class="bx">
+  <p class="hint">Vložte text e-mailu s poptávkou. Tlačítkem se pokusím vytáhnout počet osob, termín, e-mail a lokalitu – vše pak můžete upravit níže.</p>
+  <textarea class="inp" id="rawInq" rows="5" placeholder="Sem vložte text poptávky…"></textarea>
+  <div style="margin-top:8px;display:flex;gap:6px"><button class="b fill" data-act="parse">Předvyplnit z poptávky</button></div></div></details>
+ <details class="box" data-id="base"${open('base')}><summary>2 · Zadavatel a akce</summary><div class="bx">
+  ${inp('client.org','Název zadavatele (firma)','Např. ABC a.s.')}
+  <div class="row">${inp('client.person','Oslovení / kontaktní osoba','paní Nováková')}${inp('client.email','E-mail zadavatele')}</div>
+  ${inp('event.title','Název akce / nadpis nabídky','Např. Obchodní konference 2027')}
+  <div class="row">${inp('event.type','Typ akce','Konference, incentiva…')}${inp('event.date','Termín','14.–16. 5. 2027')}</div>
+  <div class="row">${inp('event.pax','Počet osob','120')}<label class="f"><span>Lokalita</span><select data-k="event.loc" data-re="1">${locOpts(e.loc,true)}</select></label></div>
+  ${e.loc==='custom'?inp('event.locCustom','Vlastní název lokality'):''}
+  <div class="row3">${inp('offerNo','Č. nabídky')}${inp('offerDate','Datum nabídky')}${inp('validity','Platnost do')}</div>
+  ${inp('heroUrl','Úvodní fotka (URL) – nepovinné','prázdné = fotka lokality')}
+  <label class="b sm" style="display:inline-block;margin:-2px 0 6px">Nahrát úvodní fotku z počítače<input type="file" accept="image/*" hidden data-up="hero"></label>
+ </div></details>
+ <details class="box" data-id="txt"${open('txt')}><summary>3 · Úvodní text a požadavky</summary><div class="bx">
+  ${ta('intro','Úvodní text (prázdné = automatické oslovení a poděkování)','',4)}
+  ${ta('inquiry','Požadavky klienta – každý na nový řádek','Sál pro 120 osob\nUbytování 2 noci…',6)}
+ </div></details>
+ <details class="box" data-id="prog"${open('prog')}><summary>4 · Program <em>${S.program.length} bodů</em></summary><div class="bx">
+  <p class="hint">Den (např. „Den 1 – čtvrtek“), čas a popis. Body se stejným dnem se seskupí.</p>
+  ${S.program.map((p,i)=>`<div class="prow"><input class="inp" data-k="program.${i}.day" value="${esc(p.day)}" placeholder="Den"><input class="inp" data-k="program.${i}.time" value="${esc(p.time)}" placeholder="Čas"><input class="inp" data-k="program.${i}.text" value="${esc(p.text)}" placeholder="Bod programu"><button class="x" data-act="rm" data-arr="program" data-i="${i}">×</button></div>`).join('')}
+  <button class="b sm" data-act="addProg">+ bod programu</button>
+ </div></details>
+ <details class="box" data-id="tips"${open('tips')}><summary>5 · Tipy na prostory <em>${S.tips.length} vybráno</em></summary><div class="bx">
+  ${S.tips.map((v,i)=>tipEd(v,i)).join('')}
+  <div class="grp">Přidat z katalogu CCB (${VENUES.length} prostor)</div>
+  <div class="row3" style="margin-bottom:6px"><select class="inp" id="fLoc"><option value="">Všechny lokality</option>${locOpts(F.loc)}</select><input class="inp" id="fMin" type="number" placeholder="Min. kapacita" value="${esc(F.min)}"><input class="inp" id="fQ" placeholder="Hledat…" value="${esc(F.q)}"></div>
+  <div class="cat" id="cat">${catList()}</div>
+  <div style="margin-top:8px"><button class="b sm" data-act="addTip">+ vlastní tip (mimo katalog)</button></div>
+ </div></details>
+ <details class="box" data-id="acts"${open('acts')}><summary>6 · Doprovodné aktivity <em>${S.acts.length+S.customActs.length} vybráno</em></summary><div class="bx">
+  <p class="hint">Samostatná sekce s fotkami. Aktivity přímo u konkrétního prostoru nastavíte v kartě tipu.</p>
+  ${Object.entries(ACT_CATS).map(([c,n])=>`<div class="grp">${n}</div><div class="chk">${ACTIVITIES.filter(a=>a.cat===c).map(a=>`<label class="${S.acts.includes(a.id)?'on':''}"><input type="checkbox" hidden data-act="togAct" value="${a.id}" ${S.acts.includes(a.id)?'checked':''}><img src="${a.img}" alt="">${esc(a.name)}</label>`).join('')}</div>`).join('')}
+  <div class="grp">Vlastní aktivity</div>
+  ${S.customActs.map((a,i)=>`<div class="tip"><div class="tip-h"><strong>${esc(a.name||'Nová aktivita')}</strong><button class="b sm red" data-act="rm" data-arr="customActs" data-i="${i}">Odebrat</button></div>
+   ${inp(`customActs.${i}.name`,'Název')}${inp(`customActs.${i}.desc`,'Krátký popis')}<div class="row">${inp(`customActs.${i}.web`,'Web (URL)')}${inp(`customActs.${i}.img`,'Fotka (URL)')}</div>
+   <label class="b sm" style="display:inline-block">Nahrát fotku<input type="file" accept="image/*" hidden data-up="cact" data-i="${i}"></label></div>`).join('')}
+  <button class="b sm" data-act="addCAct">+ vlastní aktivita</button>
+ </div></details>
+ <details class="box" data-id="bud"${open('bud')}><summary>7 · Kalkulace a lokalita <em>nepovinné</em></summary><div class="bx">
+  ${S.budget.map((b,i)=>`<div class="brow"><input class="inp" data-k="budget.${i}.item" value="${esc(b.item)}" placeholder="Položka"><input class="inp" data-k="budget.${i}.price" value="${esc(b.price)}" placeholder="Cena"><button class="x" data-act="rm" data-arr="budget" data-i="${i}">×</button></div>`).join('')}
+  <button class="b sm" data-act="addBud">+ položka</button>
+  <div style="height:8px"></div>${ta('budgetNote','Poznámka ke kalkulaci','',2)}
+  <label style="font-size:12.5px;display:flex;gap:7px;align-items:center"><input type="checkbox" data-kc="showAbout" ${S.showAbout?'checked':''}> Zobrazit sekci „O lokalitě“</label>
+ </div></details>
+ <details class="box" data-id="con"${open('con')}><summary>8 · Kontakt a loga v patičce</summary><div class="bx">
+  <div class="row">${inp('contact.name','Vyřizuje')}${inp('contact.role','Pozice')}</div>
+  <div class="row">${inp('contact.email','E-mail')}${inp('contact.phone','Telefon')}</div>
+  <div class="grp">Loga</div>
+  ${[['ccb','Carlsbad Convention Bureau'],['kv','Karlovy Vary'],['zivy','Živý kraj'],['kraj','Karlovarský kraj'],['ct','Czech Convention Bureau / CzechTourism']].map(([k,n])=>`<label style="font-size:12.5px;display:flex;gap:7px;align-items:center;margin-bottom:4px"><input type="checkbox" data-kc="logos.${k}" ${S.logos[k]?'checked':''}> ${n}</label>`).join('')}
+  ${inp('extraLogo','Další logo (URL) – nepovinné')}
+  <label class="b sm" style="display:inline-block">Nahrát logo<input type="file" accept="image/*" hidden data-up="logo"></label>
+ </div></details>`;
+ $('#ed').innerHTML=h;$('#langSel').value=S.lang;
+}
+function tipEd(v,i){return`<div class="tip"><div class="tip-h"><strong>${i+1}. ${esc(v.name||'Vlastní tip')}</strong>
+ <button class="b sm" data-act="up" data-i="${i}" title="Posunout výš">▲</button><button class="b sm" data-act="down" data-i="${i}" title="Posunout níž">▼</button><button class="b sm red" data-act="rm" data-arr="tips" data-i="${i}">Odebrat</button></div>
+ <details${v.src?'':' open'}><summary style="font-size:12px;cursor:pointer;color:#5087C7;margin-bottom:6px">Upravit údaje</summary>
+ ${inp(`tips.${i}.name`,'Název')}<div class="row">${inp(`tips.${i}.cap`,'Kapacita (osob)')}<label class="f"><span>Lokalita</span><select data-k="tips.${i}.loc">${locOpts(v.loc)}</select></label></div>
+ ${inp(`tips.${i}.addr`,'Adresa')}${ta(`tips.${i}.desc`,'Popis','',3)}<div class="row">${inp(`tips.${i}.web`,'Web partnera')}${inp(`tips.${i}.ccb`,'Odkaz na CCB')}</div></details>
+ ${ta(`tips.${i}.note`,'Proč doporučujeme (vlastní komentář)','',2)}${inp(`tips.${i}.price`,'Cena / poznámka k ceně')}
+ <div class="f"><span>Fotky (první 3 se zobrazí)</span></div>
+ <div class="thumbs">${v.imgs.map((m,j)=>`<div><img src="${esc(url(m))}" alt="">${j?`<button class="l" data-act="imgFirst" data-i="${i}" data-j="${j}" title="Dát jako hlavní">★</button>`:''}<button data-act="imgRm" data-i="${i}" data-j="${j}" title="Odebrat">×</button></div>`).join('')}</div>
+ <div style="display:flex;gap:5px;margin-bottom:8px"><input class="inp" id="iu${i}" placeholder="URL fotky…"><button class="b sm" data-act="imgAdd" data-i="${i}">Přidat</button><label class="b sm">Nahrát<input type="file" accept="image/*" multiple hidden data-up="tip" data-i="${i}"></label></div>
+ ${v.src&&VMAP[v.src]&&VMAP[v.src].imgs.some(m=>!v.imgs.includes(m))?`<button class="b sm" data-act="imgCat" data-i="${i}" style="margin-bottom:8px">+ další fotky z katalogu</button>`:''}
+ <div class="f"><span>Aktivity u tohoto tipu</span></div>
+ <div class="mini-chips">${v.acts.map(id=>ACTMAP[id]?`<span>${esc(ACTMAP[id].name)}<button data-act="tipActRm" data-i="${i}" data-id="${id}">×</button></span>`:'').join('')}</div>
+ ${actSelect(i)}<div style="height:6px"></div>${ta(`tips.${i}.actsCustom`,'Vlastní aktivity (každá na řádek)','',2)}</div>`}
+function catList(){const q=slug(F.q).toLowerCase(),min=+F.min||0;
+ const list=VENUES.filter(v=>(!F.loc||v.loc===F.loc)&&v.cap>=min&&(!q||slug(v.name+' '+v.addr).toLowerCase().includes(q))).sort((a,b)=>a.cap-b.cap);
+ if(!list.length)return'<div class="ci">Nic neodpovídá filtru.</div>';
+ return list.map(v=>{const on=S.tips.some(t=>t.src===v.slug);return`<div class="ci${on?' on':''}"><img src="${v.imgs[0]||''}" alt="" loading="lazy"><div class="t">${esc(v.name)}<small>${esc(LOCMAP[v.loc].name)} · až ${v.cap} osob</small></div>${on?'<span style="font-size:11px;color:#5087C7">✓ přidáno</span>':`<button class="b sm" data-act="addVen" data-s="${v.slug}">Přidat</button>`}</div>`}).join('')}
+
+const OPEN=new Set(['inq','base']);
+function rerender(){renderEd();renderPv();save()}
+
+/* ---------- události ---------- */
+document.addEventListener('toggle',e=>{const d=e.target;if(d.matches&&d.matches('details.box')){d.open?OPEN.add(d.dataset.id):OPEN.delete(d.dataset.id)}},true);
+document.addEventListener('input',e=>{const el=e.target;
+ if(el.dataset.k){let v=el.value;setP(S,el.dataset.k,v);renderPv();save();
+  if(el.dataset.k==='event.pax'&&!F.minTouched){F.min=v;const c=$('#cat');if(c){$('#fMin').value=v;c.innerHTML=catList()}}return}
+ if(el.id==='fQ'||el.id==='fMin'){F.q=$('#fQ').value;F.min=$('#fMin').value;if(el.id==='fMin')F.minTouched=true;$('#cat').innerHTML=catList()}});
+document.addEventListener('change',async e=>{const el=e.target;
+ if(el.dataset.k&&(el.dataset.re||el.tagName==='SELECT')){setP(S,el.dataset.k,el.value);if(el.dataset.k==='event.loc'&&el.value!=='custom'){F.loc=el.value}rerender();return}
+ if(el.dataset.kc){setP(S,el.dataset.kc,el.checked);renderPv();save();return}
+ if(el.id==='fLoc'){F.loc=el.value;$('#cat').innerHTML=catList();return}
+ if(el.id==='langSel'){S.lang=el.value;renderPv();save();return}
+ if(el.id==='openSel'){if(el.value&&DB[el.value]){S=DB[el.value];norm(S);try{localStorage.setItem(KEY+'_cur',S.id)}catch(_){}renderEd();renderPv()}return}
+ if(el.dataset.act==='togAct'){const id=el.value;S.acts=el.checked?[...S.acts,id]:S.acts.filter(x=>x!==id);el.parentElement.classList.toggle('on',el.checked);renderPv();save();return}
+ if(el.dataset.act==='tipActAdd'){const t=S.tips[+el.dataset.i];if(el.value&&!t.acts.includes(el.value))t.acts.push(el.value);rerender();return}
+ if(el.dataset.up){const files=[...el.files];if(!files.length)return;toast('Zpracovávám fotky…');const imgs=(await Promise.all(files.map(readImg))).filter(Boolean);
+  if(el.dataset.up==='hero')S.heroUrl=imgs[0];if(el.dataset.up==='logo')S.extraLogo=imgs[0];
+  if(el.dataset.up==='tip')S.tips[+el.dataset.i].imgs.unshift(...imgs);if(el.dataset.up==='cact')S.customActs[+el.dataset.i].img=imgs[0];rerender();toast('Fotka přidána');return}
+ if(el.id==='jsonIn'){const f=el.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!o.event)throw 0;o.id=o.id||uid();norm(o);S=o;DB[S.id]=S;rerender();toast('Nabídka načtena')}catch(_){toast('Soubor nelze načíst')}el.value=''}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.tagName==='INPUT'||b.tagName==='SELECT')return;const a=b.dataset.act,i=+b.dataset.i;
+ switch(a){
+ case'new':if(!confirm('Založit novou prázdnou nabídku? Aktuální zůstane uložená v seznamu.'))return;S=blank();OPEN.clear();OPEN.add('inq');OPEN.add('base');rerender();save(1);break;
+ case'dup':S=JSON.parse(JSON.stringify(S));S.id=uid();S.offerNo='';S.offerDate=today();rerender();save(1);toast('Vytvořena kopie');break;
+ case'del':if(!confirm('Smazat tuto nabídku z prohlížeče?'))return;delete DB[S.id];try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(_){}S=Object.values(DB)[0]||blank();norm(S);rerender();break;
+ case'full':document.body.classList.toggle('full');b.textContent=document.body.classList.contains('full')?'Upravit':'Náhled';break;
+ case'print':window.print();break;
+ case'json':download(JSON.stringify(S,null,1),fname('json'),'application/json');break;
+ case'export':download(standalone(S),fname('html'),'text/html');toast('Webová nabídka stažena');break;
+ case'parse':parseInq();break;
+ case'addProg':{const last=S.program[S.program.length-1];S.program.push({day:last?last.day:'Den 1',time:'',text:''});OPEN.add('prog');rerender();break}
+ case'addBud':S.budget.push({item:'',price:''});rerender();break;
+ case'addCAct':S.customActs.push({name:'',desc:'',web:'',img:''});rerender();break;
+ case'addTip':S.tips.push({src:'',name:'',loc:S.event.loc!=='custom'?S.event.loc:'kv',addr:'',cap:'',desc:'',web:'',ccb:'',imgs:[],acts:[],actsCustom:'',note:'',price:''});rerender();break;
+ case'addVen':S.tips.push(tipFromVenue(VMAP[b.dataset.s]));rerender();toast('Přidáno: '+VMAP[b.dataset.s].name);break;
+ case'rm':S[b.dataset.arr].splice(i,1);rerender();break;
+ case'up':if(i>0){[S.tips[i-1],S.tips[i]]=[S.tips[i],S.tips[i-1]];rerender()}break;
+ case'down':if(i<S.tips.length-1){[S.tips[i+1],S.tips[i]]=[S.tips[i],S.tips[i+1]];rerender()}break;
+ case'imgRm':S.tips[i].imgs.splice(+b.dataset.j,1);rerender();break;
+ case'imgFirst':{const t=S.tips[i];const [m]=t.imgs.splice(+b.dataset.j,1);t.imgs.unshift(m);rerender();break}
+ case'imgAdd':{const v=url($('#iu'+i).value);if(!v){toast('Zadejte platnou URL fotky');return}S.tips[i].imgs.push(v);rerender();break}
+ case'imgCat':{const t=S.tips[i];VMAP[t.src].imgs.forEach(m=>{if(!t.imgs.includes(m))t.imgs.push(m)});rerender();break}
+ case'tipActRm':S.tips[i].acts=S.tips[i].acts.filter(x=>x!==b.dataset.id);rerender();break;
+ }});
+
+function parseInq(){const raw=$('#rawInq').value.trim();if(!raw){toast('Nejdřív vložte text poptávky');return}
+ const found=[];
+ const pax=raw.match(/(\d{1,4})\s*(?:\+\s*)?(osob|os\.|účastník|lidí|hostů|zaměstnanc|people|pax|persons|participants|guests|Personen|Teilnehmer|Gäste)/i);if(pax){S.event.pax=pax[1];F.min=pax[1];found.push('počet osob')}
+ const dt=raw.match(/\d{1,2}\.\s?\d{1,2}\.(?:\s?\d{2,4})?(?:\s*[–-]\s*\d{1,2}\.\s?\d{1,2}\.\s?\d{2,4})?|\d{1,2}\.\s?[–-]\s?\d{1,2}\.\s?\d{1,2}\.\s?\d{2,4}/);if(dt){S.event.date=dt[0].replace(/\s+/g,' ');found.push('termín')}
+ const em=raw.match(/[\w.+-]+@[\w-]+\.[\w.-]+/);if(em&&!S.client.email){S.client.email=em[0];found.push('e-mail')}
+ const LRX={kv:/karlov\S* var/i,ml:/mariánsk\S* lázn/i,fl:/františkov\S* lázn/i,cheb:/cheb/i,jach:/jáchymov/i,ostrov:/ostrov/i,kh:/krušn\S* hor|boží dar|klínovec/i,sokolov:/sokolov/i,loket:/lok(et|ti|te)\b/i};const lc=LOCATIONS.find(l=>LRX[l.id]&&LRX[l.id].test(raw));if(lc){S.event.loc=lc.id;F.loc=lc.id;found.push('lokalita')}
+ const kw=[['konferenc','Konference'],['incentiv','Incentiva'],['teambuild','Teambuilding'],['školení','Školení'],['kongres','Kongres'],['veletrh','Veletrh'],['večírek','Firemní večírek'],['seminář','Seminář']];
+ if(!S.event.type){const ty=kw.filter(k=>raw.toLowerCase().includes(k[0])).map(k=>k[1]);if(ty.length){S.event.type=ty.slice(0,2).join(' + ');found.push('typ akce')}}
+ if(!S.inquiry.trim())S.inquiry=raw.split('\n').map(x=>x.trim()).filter(x=>x&&x.length<220&&!/^(dobrý den|s pozdravem|děkuji|hello|dear|best regards|mit freundlichen)/i.test(x)).join('\n');
+ OPEN.add('base');OPEN.add('txt');rerender();toast(found.length?'Nalezeno: '+found.join(', '):'Nic jsem nerozpoznal – vyplňte ručně')}
+
+function fname(ext){const p=['Nabidka',slug(S.client.org)||'CCB',slug(S.event.date)].filter(Boolean).join(' - ').replace(/[^\w .-]/g,'');return p+'.'+ext}
+function download(txt,name,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function standalone(s){const css=document.getElementById('offer-css').textContent;const t=L[s.lang]||L.cs;
+ const title=(t.offer+' – '+(s.client.org||'Carlsbad Convention Bureau')).replace(/</g,'');
+ return`<!DOCTYPE html>\n<html lang="${s.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title>
+<link rel="icon" href="${LOGO_BASE}logo.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>html,body{margin:0}${css}</style></head><body>${renderOffer(s)}</body></html>`}
+function fillOpen(){const sel=$('#openSel');const list=Object.values(DB).sort((a,b)=>(b.updated||0)-(a.updated||0));
+ sel.innerHTML=`<option value="">Uložené nabídky (${list.length})…</option>`+list.map(o=>`<option value="${o.id}"${o.id===S.id?' selected':''}>${esc((o.client.org||'Bez názvu')+(o.event.date?' · '+o.event.date:''))}</option>`).join('')}
+
+load();renderEd();renderPv();fillOpen();
+</script>
+</body>
+</html>
